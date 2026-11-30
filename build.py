@@ -230,8 +230,8 @@ def build(level, with_audio=True, refresh_metadata=False, refresh_from_id=None):
             "audio": {"normal": f"audio/{sid}.mp3", "slow": f"audio/{sid}_slow.mp3"},
             "audio_meta": {"engine": "cosyvoice2-0.5B", "voice": "zh-female-studio",
                            "license": "Apache-2.0", "sample_rate": 24000,
-                           **({"slow_method": "ffmpeg-atempo", "slow_speed": 0.8,
-                               "synthesis_speed": 1.0} if level == 7 else {})},
+                           "slow_method": "ffmpeg-atempo", "slow_speed": 0.8,
+                           "synthesis_speed": 1.0},
         }
         review.extend(review_flags(sid, tokens, cedict.vocab))
 

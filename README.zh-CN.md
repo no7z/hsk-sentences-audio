@@ -64,7 +64,7 @@ print(card["chinese"], audio_url(card, speed="slow"))
 ### 已知限制
 
 - **词义**多为词典释义，不是逐句翻译。1–6 级已逐词核对，有歧义的词按句子核对过，但一条释义仍可能列出句中没用到的义项。7–9 档按读音匹配词义，但不一定贴合句中的义项。
-- **音频**是合成语音。高等音频用语音识别筛查过，标记出的句子已重新合成，但没有逐句人工听审。1–6 级的两种语速是分别合成的，慢速不一定慢很多，有 357 句的慢速反而比常速短。
+- **音频**是合成语音。高等音频用语音识别筛查过，标记出的句子已重新合成，但没有逐句人工听审。慢速由常速按 0.8 倍降速得到（约长 24%），发音和快慢随常速而定。1–6 级没有留下原始 PCM，慢速由常速 MP3 转制。见[慢速音频说明](docs/SLOW-AUDIO-20261117.md)。
 - **高等词汇**：不在任何官方词表里的词仍待审核；4 个句群类语法点无法用单句体现。见[语法覆盖审计](docs/advanced-grammar-coverage.md)和[高等档进度](docs/ADVANCED-2021.md)。
 
 ## 数据长什么样
@@ -90,7 +90,8 @@ print(card["chinese"], audio_url(card, speed="slow"))
   "grammar_tags": ["1-09"],
   "audio": { "normal": "audio/hsk1-0002.mp3", "slow": "audio/hsk1-0002_slow.mp3" },
   "audio_meta": { "engine": "cosyvoice2-0.5B", "voice": "zh-female-studio",
-                  "license": "Apache-2.0", "sample_rate": 24000 }
+                  "license": "Apache-2.0", "sample_rate": 24000,
+                  "slow_method": "ffmpeg-atempo", "slow_speed": 0.8, "synthesis_speed": 1.0 }
 }
 ```
 

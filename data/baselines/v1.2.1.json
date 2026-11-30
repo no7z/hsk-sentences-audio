@@ -6,9 +6,9 @@
   "legacy_records_sha256": "10537cecf928bc3b96bc3310d56d5fd2db9ece95ad849e0e101e776856566717"
  },
  "records": 4354,
- "legacy_records_sha256": "c99a4122d675d55b20fd0707f3449e5e408c8be55f121974b5c828d6586079f4",
+ "legacy_records_sha256": "cacf883ce748188cc8f228fb922471d58fcbf372d770e0eb1eac81059592298b",
  "audio_files": 8708,
- "audio_tree_sha256": "8ed3e32a485494e9e8cd494e17e73eb08e8cf43aceadd78b50df3719ef608786",
+ "audio_tree_sha256": "75ca4d7bab889bbf3a60db00788ecf53bfce3079b75744f41cc0060731cb7984",
  "audio_hash_method": "SHA256 of UTF-8 sorted relative POSIX path + NUL + file SHA256 + LF for each audio file",
  "reference": {
   "data/reference/ref_female.txt": "43eeb6542a3d6b6b027c7355ef3caff06702e65ba4f555563a27696b8dd5b2c8",
@@ -12242,6 +12242,22 @@
     "hsk6-1041": [
      "个: used in 自個兒|自个儿[zi4 ge3 r5] -> (classifier used before a noun that has no specific classifier)",
      "在: to exist; to be alive; (of sb or sth) to be (located) at -> at; in; on; (before a verb) in the process of"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "fields": [
+    "audio files (slow)",
+    "audio_meta.slow_method",
+    "audio_meta.slow_speed",
+    "audio_meta.synthesis_speed"
+   ],
+   "reason": "The slow takes of levels 1-6 were separate syntheses at native speed=0.8, so their length relative to the normal take varied (0.597-2.69x; 357 shorter than the normal take). All are replaced by the published normal MP3 decoded and slowed with ffmpeg atempo=0.8, then encoded with libmp3lame -qscale:a 2 (ratio now 1.214-1.260x). Unlike the 7-9 band, which slows the uncompressed PCM, this adds one lossy generation: the legacy normal takes were synthesized without a fixed seed and cannot be reproduced. Normal audio, text, pinyin, segmentation and glosses unchanged.",
+   "records": {
+    "scope": [
+     "4,352 of the 4,354 legacy records",
+     "hsk4-0420 and hsk5-0178 excluded: already PCM + atempo=0.8 since 2026-11-23"
     ]
    }
   }
