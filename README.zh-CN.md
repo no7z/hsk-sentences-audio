@@ -2,15 +2,47 @@
 
 **中文** | [English](README.md)
 
-> 中文分级句子数据集：句子 + 拼音 + 英文翻译 + 逐词词义 + 语法点标注 + 常速/慢速音频，依官方 HSK 3.0 标准分级，开箱即用的 JSON + MP3。
+![数据集中的一句话：每个词上方是拼音、下方是英文词义，附整句翻译和常速、慢速录音的波形](docs/cover-zh.png)
 
-为中文学习类应用提供现成的数据层。每个句子都是一条自包含的结构化记录，配套双速音频，可直接用于闪卡、跟读、听力、SRS 等场景。
+[![npm](https://img.shields.io/npm/v/hsk-sentences-audio?color=c0392b)](https://www.npmjs.com/package/hsk-sentences-audio) [![PyPI](https://img.shields.io/pypi/v/hsk-sentences-audio?color=c0392b)](https://pypi.org/project/hsk-sentences-audio/) [![Data: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-6b6b6b)](ATTRIBUTION.md) [![Code: MIT](https://img.shields.io/badge/code-MIT-6b6b6b)](LICENSE)
 
-**[在线体验数据浏览器](https://no7z.github.io/hsk-sentences-audio/)** · [开发者接入](https://no7z.github.io/hsk-sentences-audio/setup.html) · [npm](https://www.npmjs.com/package/hsk-sentences-audio) · [PyPI](https://pypi.org/project/hsk-sentences-audio/) · [Hugging Face](https://huggingface.co/datasets/no7z/hsk-sentences-audio)
+9,931 个中文句子，按官方 HSK 3.0 标准（GF0025-2021）分级，每句带拼音、英文翻译、逐词词义、语法点标注和两段合成音频。数据是普通的 JSON 加 MP3，可用于闪卡、跟读、听力和 SRS 应用。
 
-[![筛选到 HSK 2 饮食主题的句子浏览器](docs/browser-preview.png)](https://no7z.github.io/hsk-sentences-audio/)
+**[在线浏览句子](https://no7z.github.io/hsk-sentences-audio/)** · [开发者接入](https://no7z.github.io/hsk-sentences-audio/setup.html) · [npm](https://www.npmjs.com/package/hsk-sentences-audio) · [PyPI](https://pypi.org/project/hsk-sentences-audio/) · [Hugging Face](https://huggingface.co/datasets/no7z/hsk-sentences-audio)
 
-## 当前规模
+## 快速开始
+
+```bash
+npm install hsk-sentences-audio   # JavaScript / TypeScript
+pip install hsk-sentences-audio   # Python
+```
+
+```js
+import { loadSentences, filterSentences, audioUrl } from "hsk-sentences-audio";
+
+const all = await loadSentences();
+const cards = filterSentences(all, { level: 2, topic: "food", limit: 20 });
+console.log(cards[0].chinese, audioUrl(cards[0], { speed: "slow" }));
+```
+
+```python
+from hsk_sentences_audio import audio_url, iter_sentences
+
+card = next(iter_sentences(level=2, topic="food"))
+print(card["chinese"], audio_url(card, speed="slow"))
+```
+
+两个加载器都没有依赖，自带 20 MB 的 JSON；音频（约 610 MB）用到时才按 URL 获取，默认来自 GitHub，也可以换成你自己的地址。
+
+## 在线浏览
+
+[![筛选到 HSK 2 自然动物主题的句子浏览页](docs/browser-preview-zh.png)](https://no7z.github.io/hsk-sentences-audio/)
+
+可按汉字、拼音或英文搜索，并按原编排等级、2025 考试词汇估算、主题、句型和语法点筛选。可以[在线使用](https://no7z.github.io/hsk-sentences-audio/)，也可以离线打开 `dist/index.html`。
+
+[开发者接入页](https://no7z.github.io/hsk-sentences-audio/setup.html)（离线：`dist/setup.html`）可以导出 SQL（SQLite/PostgreSQL/MySQL）、CSV 和 Anki 文件，提供可复制的 Swift / TypeScript / Kotlin 数据模型，还能为 iOS SRS 应用、FastAPI 后端或 React 练习页生成带完整 schema 的 LLM 提示词。
+
+## 数据规模
 
 | 等级 | 句子数 | 词表覆盖 | 超纲词 |
 |---|---|---|---|
@@ -23,22 +55,21 @@
 | HSK 7–9（合并档） | 5577 | 100%（5620/5620 种字形） | 不适用* |
 | **合计** | **9931 句** | — | — |
 
-v1.2.1 覆盖 GF0025-2021 **全部三个阶段**：1–6 级（初等、中等）和 7–9 高等合并档。配套音频 **19,862 个 MP3**（每句常速 + 慢速各一，约 610 MB）。
+\* 7–9 是最高档，没有更高等级可排除。存储值为 `hsk_level: 7`，表示合并档，不是单独的七级。
 
-\* 7–9 是最高档，没有更高等级可言；不在任何官方词表里的词另行列出待审（见下文）。
+音频共 19,862 个 MP3，每句常速、慢速各一个。
 
-当前数据新增了原标准高等档 **5,577 句**，存储值为 `hsk_level: 7`（7–9 合并档，不是单独的七级）。
-高等词表 5,620 种字形全部有例句，148 个高等语法点中 144 个至少有 2 句候选例句
-（[语法覆盖审计](docs/advanced-grammar-coverage.md)；其余 4 个是句群，单句无法体现）。
-工作数据共 9,931 条、19,862 个音频。高等音频只做了 ASR 筛查、未全量人工听审，表外词仍待审核。
-自 v1.2.1 起 npm / PyPI / Hugging Face 软件包均含全部 9,931 条。详见 [高等档进度与复现说明](docs/ADVANCED-2021.md)。
-按 2025 考试大纲的词汇估算对全部等级同样计算：旧 1–6 级中有 422 句、新编高等句中有 4,513 句估算为 7–9 合并档。
+分级依据《国际中文教育中文水平等级标准》（GF0025-2021，即「HSK 3.0」）。1–6 级的句子**只使用该级及以下的词汇**（零超纲），并系统覆盖该级词表，两项都可用仓库内的校验器复核。7–9 高等档用到的表外词列在 `docs/advanced-progress.json` 待审，不作零超纲声明。
 
-分级依据《国际中文教育中文水平等级标准》（GF0025-2021，即 "HSK 3.0"）：每一级的句子**只使用该级及以下的词汇**（零超纲），并系统性覆盖该级词表——两项指标均可用仓库内的校验器复核，不是口头声明。
+### 已知限制
+
+- **1–6 级的词义**取词典的第一个义项，有些与句意不符（例如把「坐」解释成姓氏），有些为空。7–9 档按读音匹配词义，但不一定贴合句中的义项。
+- **音频**是合成语音。高等音频用语音识别筛查过，标记出的句子已重新合成，但没有逐句人工听审。1–6 级的两种语速是分别合成的，慢速不一定慢很多，有 357 句的慢速反而比常速短。
+- **高等词汇**：不在任何官方词表里的词仍待审核；4 个句群类语法点无法用单句体现。见[语法覆盖审计](docs/advanced-grammar-coverage.md)和[高等档进度](docs/ADVANCED-2021.md)。
 
 ## 数据长什么样
 
-`dist/sentences.json` 中的一条记录：
+`dist/sentences.json` 中的一条记录（有删节）：
 
 ```json
 {
@@ -67,53 +98,19 @@ v1.2.1 覆盖 GF0025-2021 **全部三个阶段**：1–6 级（初等、中等�
 
 - **pinyin / tokens.pinyin** — 处理过轻声（认识 = rèn **shi**）、上下文多音字（要 = yào）、儿化（哪儿 = nǎr）；整句拼音与逐词拼音保证一致
 - **exam_vocab_level_2025** — 按 2025 年 HSK 考试大纲估算的词汇等级：取分词结果中的最高词汇等级，未收录词退回按认读字等级计算。值为 1–6，`7` 表示 **7–9 级合并档**；缺少词表、没有可分级汉字或回退时存在未收录汉字则为 `null`。这**不是官方认定的句子／考试等级**：不判断语法、语境或词义，同形词取最低收录等级。原 `hsk_level` 仍表示按 GF0025-2021 编排的等级。构建时另装 `pip install -r requirements-exam.txt`（已核对的第三方 [hsk30](https://pypi.org/project/hsk30/)，固定 0.3.0）；不安装也可运行原文本管线。
-- **topic** — 18 个主题（问候礼貌 / 家庭 / 时间日期 / 饮食 / 出行交通 / 健康身体…）
+- **topic** — 23 个分类（问候礼貌 / 家庭 / 时间日期 / 饮食 / 出行交通 / 健康身体…）
 - **sentence_type** — 陈述句 / 疑问句 / 祈使句
 - **grammar_tags** — 官方语法点编号（如 `"1-09"` =【一09】程度副词），对照表见 `data/grammar_points.json`（含官方分类、等级、例句）
 - **audio** — 常速 + 慢速 MP3，本地合成（CosyVoice2，Apache-2.0），已做去杂音后处理，可随数据集自由再分发
-- 新高等试制批次的慢速音频，经用户对照试听后，改用原生常速 PCM 加 `atempo=0.8` 降速；原有 1–6 级音频保留。见[慢速音色排查](docs/SLOW-AUDIO-20261117.md)。
+- 高等（7–9）慢速音频由原生常速 PCM 加 `atempo=0.8` 降速得到，经对照试听选定；1–6 级音频早于这一做法。见[慢速音色排查](docs/SLOW-AUDIO-20261117.md)。
 
-## 直接使用
+## 其他获取方式
 
-- **浏览数据**：打开[在线浏览器](https://no7z.github.io/hsk-sentences-audio/)，或双击 `dist/index.html` 获得同样的离线体验。支持搜索与四维联动筛选（等级 / 主题 / 句型 / 语法点，计数实时联动），点击播放音频
-- **接入开发**：打开[开发者接入页](https://no7z.github.io/hsk-sentences-audio/setup.html)，或离线打开 `dist/setup.html`——一键导出 SQL（SQLite/PostgreSQL/MySQL）、CSV、Anki 导入文件；复制即用的 Swift / TypeScript / Kotlin 数据模型；按目标（iOS SRS 应用 / FastAPI 后端 / React 练习页）生成携带完整 schema 说明的 LLM 提示词
-- **程序读取**：直接消费 `dist/sentences.json` + `dist/audio/`
-
-## 分发包
-
-仓库现已包含可发 registry 的零依赖 loader。npm tarball 与 Python wheel 只携带
-6.1 MB JSON 数据；169 MB 音频通过可配置 URL 按需加载，不会拖大普通安装。
-
-```bash
-# JavaScript / TypeScript（发布到 registry 后）
-npm install hsk-sentences-audio
-
-# Python（发布到 registry 后）
-pip install hsk-sentences-audio
-```
-
-```js
-import { loadSentences, filterSentences, audioUrl } from "hsk-sentences-audio";
-const all = await loadSentences();
-const cards = filterSentences(all, { level: 2, topic: "food", limit: 20 });
-console.log(cards[0].chinese, audioUrl(cards[0], { speed: "slow" }));
-```
-
-```python
-from hsk_sentences_audio import audio_url, iter_sentences
-card = next(iter_sentences(level=2, topic="food"))
-print(card["chinese"], audio_url(card, speed="slow"))
-```
-
-- npm 包源码：[`packages/npm`](packages/npm)
-- PyPI 包源码：[`packages/python`](packages/python)
+- 本仓库的 [`dist/sentences.json`](dist/sentences.json) 和 [`dist/audio/`](dist/audio)
+- 加载器源码：[`packages/npm`](packages/npm)、[`packages/python`](packages/python)
 - 最小 React 接入示例：[`examples/react`](examples/react)
-- Hugging Face data card 与导出器：[`huggingface`](huggingface)；运行
-  `python scripts/export_huggingface.py` 默认带全部音频，暂存纯文本可加
-  `--audio-mode none`
-
-构建和发布刻意分开；registry 凭据与已验证命令见
-[`RELEASING.md`](RELEASING.md)。
+- Hugging Face 数据集说明与导出脚本：[`huggingface`](huggingface)、`python scripts/export_huggingface.py`
+- 维护者发布命令：[`RELEASING.md`](RELEASING.md)
 
 ## 从源码构建
 
@@ -142,7 +139,7 @@ python build.py --level 1            # 全量构建（断点续跑）
 
 - **分级校验**（`scripts/hsk_validate.py`）：按官方词表逐词检查——containment（报出任何高于目标级的词，目标零超纲）与 coverage（目标级词表覆盖率），"符合 HSK X 级"是能跑出数字的属性
 - **语法点注册表**（`data/grammar_points.json`）：官方一至六级全部 413 个语法点（编号/等级/分类/例句），其中 70 个带自动检测规则；规则由 `scripts/test_grammar_rules.py` 的回归测试保护（历史误报均固化为负例）
-- **拼音**：pypinyin 提供句级上下文 + CC-CEDICT 批量播种轻声/儿化修正 + 人工 override 层（`data/overrides.json`），文字与音频同源
+- **拼音**：pypinyin 提供句级上下文 + CC-CEDICT 批量播种轻声/儿化修正 + 人工 override 层（`data/overrides.json`，高等另有 `data/advanced_overrides.json`）；音频由 CosyVoice 自己的 G2P 读同一份中文文本，多音字读音靠识别筛查和试听核对，不由拼音字段决定
 - **分词**：jieba（HMM 关闭）+ HSK 全级词表回拆（自动拆开"坐地铁/很漂亮"类粘连）+ 例外表
 - **音频**：CosyVoice2-0.5B 本地合成，录音棚女声音色，开头瞬态裁除 + 淡入；合成语音（synthetic voice），下游使用建议照惯例标注
 - **审核流**：构建时自动标红多音字/未收录词（`dist/review_flags.txt`）→ 人工确认 → 修正沉淀进 `data/overrides.json`，一次生效永久复用
@@ -156,12 +153,6 @@ python build.py --level 1            # 全量构建（断点续跑）
 ```
 
 拼音、繁体、分词、词义、主题、句型、语法点、音频全部由管线自动生成；跑一遍校验器确认零超纲即可。
-
-## 许可
-
-- **代码**：MIT（见 `LICENSE`）
-- **数据集 `dist/`**：CC-BY-SA 4.0（词义与逐词拼音含 CC-CEDICT 衍生内容；音频由 Apache-2.0 的 CosyVoice2 合成）
-- 完整来源与署名见 [ATTRIBUTION.md](ATTRIBUTION.md)
 
 ## 两套分级独立使用
 
@@ -191,3 +182,9 @@ CSV、SQL 与开发者模型包含新字段；浏览页提供“原编排 · 202
 `data/grammar_points.json` 中的原始中文术语与稳定编号保持不变；辅助英译单独放在
 `data/grammar_i18n_en.json`，不代表官方英文译名。悬浮解释保留原始中文及编号。
 新增句子引用新的语法点时，需要同时补齐英文标签和解释，否则网页构建会提示缺项。
+
+## 许可
+
+- **代码**：MIT（见 `LICENSE`）
+- **数据集 `dist/`**：CC-BY-SA 4.0（词义与逐词拼音含 CC-CEDICT 衍生内容；音频由 Apache-2.0 的 CosyVoice2 合成）
+- 完整来源与署名见 [ATTRIBUTION.md](ATTRIBUTION.md)
