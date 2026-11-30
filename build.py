@@ -112,6 +112,17 @@ def load_hsk_vocab():
     return v
 
 
+def token_gloss(word, pinyin, nth, sentence_gloss, gloss_override, cedict):
+    """词义优先级：句内「词#n」→ 句内「词」→ 全局「词|拼音」→ 全局「词」→ 按读音匹配的 CEDICT 义项。"""
+    for key in (f"{word}#{nth}", word):
+        if key in sentence_gloss:
+            return sentence_gloss[key]
+    for key in (f"{word}|{pinyin}", word):
+        if key in gloss_override:
+            return gloss_override[key]
+    return cedict.gloss_for(word, pinyin)
+
+
 def build(level, with_audio=True, refresh_metadata=False, refresh_from_id=None):
     overrides = json.loads(OVERRIDES_PATH.read_text(encoding="utf-8"))
     cedict = Cedict(CEDICT_PATH)
@@ -123,6 +134,8 @@ def build(level, with_audio=True, refresh_metadata=False, refresh_from_id=None):
     hsk_vocab = load_hsk_vocab()
     token_py_override = overrides.get("token_pinyin", {})
     gloss_override = overrides.get("gloss", {})
+    if level <= 6:
+        gloss_override = {**gloss_override, **overrides.get("gloss_levels_1_6", {})}
     if level == 7:
         advanced_overrides = json.loads((ROOT / "data/advanced_overrides.json").read_text(encoding="utf-8"))
         seg_exceptions = {**seg_exceptions, **advanced_overrides.get("segmentation", {})}
@@ -193,9 +206,12 @@ def build(level, with_audio=True, refresh_metadata=False, refresh_from_id=None):
         tok_py = overridden
         # 「一」「不」按 GF0025 词表体例标变调（覆盖层写本调即可，这里统一处理）
         tok_py = P.apply_yi_bu_sandhi(zh, tokens_w, tok_py)
-        tokens = [{"word": w, "pinyin": py,
-                   "gloss_en": s.get("gloss", {}).get(w, gloss_override.get(w, cedict.gloss_for(w, py) if level == 7 else cedict.gloss.get(w, "")))}
-                  for w, py in zip(tokens_w, tok_py)]
+        seen = Counter()
+        tokens = []
+        for w, py in zip(tokens_w, tok_py):
+            seen[w] += 1
+            tokens.append({"word": w, "pinyin": py,
+                           "gloss_en": token_gloss(w, py, seen[w], s.get("gloss", {}), gloss_override, cedict)})
 
         rec = {
             "id": sid,

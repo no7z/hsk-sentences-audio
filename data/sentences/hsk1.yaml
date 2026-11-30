@@ -46,7 +46,7 @@ sentences:
   - { chinese: "我们班有四十个学生。", en: "Our class has forty students.", grammar: ["班"] }
   - { chinese: "这是第二次。", en: "This is the second time.", grammar: ["第二", "次"] }
   - { chinese: "一半是我的，一半是你的。", en: "Half is mine, half is yours.", grammar: ["一半"] }
-  - { chinese: "这本书一百块钱。", en: "This book is one hundred yuan.", grammar: ["百", "块"] }
+  - { chinese: "这本书一百块钱。", en: "This book is one hundred yuan.", grammar: ["百", "块"], gloss: { 块: "yuan (unit of money)" } }
   - { chinese: "弟弟六岁，妹妹三岁。", en: "Little brother is six, little sister is three.", grammar: ["岁"] }
   - { chinese: "南边比北边热。", en: "The south is hotter than the north.", grammar: ["比", "南边"] }
 
@@ -116,7 +116,7 @@ sentences:
   # —— 地点与方位 ——
   - { chinese: "他在北京工作。", en: "He works in Beijing.", grammar: [] }
   - { chinese: "书在桌子上。", en: "The book is on the table.", grammar: ["上"] }
-  - { chinese: "书在桌子下。", en: "The book is under the table.", grammar: ["下"] }
+  - { chinese: "书在桌子下。", en: "The book is under the table.", grammar: ["下"], gloss: { 下: "under; below" } }
   - { chinese: "商店在医院旁边。", en: "The shop is next to the hospital.", grammar: ["旁边"] }
   - { chinese: "图书馆在学校里边。", en: "The library is inside the school.", grammar: ["里边"] }
   - { chinese: "外边下雨了。", en: "It is raining outside.", grammar: ["外边", "下雨"] }
@@ -133,12 +133,12 @@ sentences:
   # —— 出行与交通 ——
   - { chinese: "我要去火车站。", en: "I want to go to the train station.", grammar: ["火车站"] }
   - { chinese: "我们打车去机场。", en: "We take a taxi to the airport.", grammar: ["打车", "机场"] }
-  - { chinese: "他坐飞机去外国。", en: "He goes abroad by plane.", grammar: ["坐 + 交通工具", "外国"] }
+  - { chinese: "他坐飞机去外国。", en: "He goes abroad by plane.", grammar: ["坐 + 交通工具", "外国"], gloss: { 坐: "to travel by; to take (a vehicle)" } }
   - { chinese: "请上车，我们走。", en: "Please get in, let's go.", grammar: ["上车"] }
   - { chinese: "到了，请下车。", en: "We've arrived, please get off.", grammar: ["下车"], token_pinyin: { 了: "le" } }
   - { chinese: "汽车在马路上。", en: "The car is on the road.", grammar: ["汽车", "马路"], token_pinyin: { 上: "shàng" } }
   - { chinese: "我买车票，你买机票。", en: "I buy the train ticket, you buy the plane ticket.", grammar: ["车票", "机票"] }
-  - { chinese: "火车快到站了。", en: "The train is almost at the station.", grammar: ["快 … 了"] }
+  - { chinese: "火车快到站了。", en: "The train is almost at the station.", grammar: ["快 … 了"], gloss: { 快: "soon; about to" } }
   - { chinese: "路口有很多人和车。", en: "There are many people and cars at the intersection.", grammar: ["路口"] }
   - { chinese: "他坐在车上看书。", en: "He reads on the bus.", grammar: ["车上"] }
   - { chinese: "回家的路上，我买了面包。", en: "On the way home, I bought bread.", grammar: ["路上", "回家"] }
@@ -148,7 +148,7 @@ sentences:
   - { chinese: "这个太贵了。", en: "This is too expensive.", grammar: ["太 … 了", "贵"] }
   - { chinese: "那个不贵，我要买。", en: "That one is not expensive, I'll buy it.", grammar: ["要"] }
   - { chinese: "这本书多少钱？", en: "How much is this book?", grammar: ["多少钱"], token_pinyin: { 多少: "duō shao" } }
-  - { chinese: "这个八块钱。", en: "This is eight yuan.", grammar: ["块"] }
+  - { chinese: "这个八块钱。", en: "This is eight yuan.", grammar: ["块"], gloss: { 块: "yuan (unit of money)" } }
   - { chinese: "我的钱包在包里。", en: "My wallet is in the bag.", grammar: ["钱包"] }
   - { chinese: "商场里人很多。", en: "There are many people in the mall.", grammar: ["商场"] }
   - { chinese: "书店在商店后边。", en: "The bookstore is behind the shop.", grammar: ["书店"] }
@@ -162,7 +162,7 @@ sentences:
   - { chinese: "我想吃鸡蛋和肉。", en: "I want to eat eggs and meat.", grammar: ["鸡蛋", "肉"] }
   - { chinese: "我饿了，也渴了。", en: "I am hungry and thirsty.", grammar: ["饿 / 渴"] }
   - { chinese: "水果很好吃，我买一些。", en: "The fruit is delicious, I'll buy some.", grammar: ["水果"] }
-  - { chinese: "请给我一杯茶。", en: "Please give me a cup of tea.", grammar: [] }
+  - { chinese: "请给我一杯茶。", en: "Please give me a cup of tea.", grammar: [], gloss: { 给: "to give" } }
   - { chinese: "我们晚饭吃面条儿和包子。", en: "We eat noodles and buns for dinner.", grammar: ["面条儿", "包子", "晚饭"] }
 
   # —— 天气与状态 ——
@@ -196,14 +196,14 @@ sentences:
   - { chinese: "我的电脑很新。", en: "My computer is new.", grammar: ["电脑"] }
   - { chinese: "桌子上有一本书和一个本子。", en: "There is a book and a notebook on the table.", grammar: ["本子"] }
   - { chinese: "我喜欢这本课本和课文。", en: "I like this textbook and text.", grammar: ["课本", "课文"] }
-  - { chinese: "请给我地图。", en: "Please give me the map.", grammar: ["地图"] }
+  - { chinese: "请给我地图。", en: "Please give me the map.", grammar: ["地图"], gloss: { 给: "to give" } }
   - { chinese: "房间里有很多桌子。", en: "There are many tables in the room.", grammar: ["房间"] }
   - { chinese: "我的书放在桌子上。", en: "My book is placed on the table.", grammar: ["放"] }
   - { chinese: "洗手间在哪里？", en: "Where is the restroom?", grammar: ["洗手间", "哪里"] }
   - { chinese: "我们都爱我们的国家。", en: "We all love our country.", grammar: ["爱", "国家"] }
   - { chinese: "今天外边很热。", en: "It is very hot outside today.", grammar: ["外边"] }
   - { chinese: "这本书很有名，也很有用。", en: "This book is famous and useful.", grammar: ["有名 / 有用"] }
-  - { chinese: "学校很远，我坐车去。", en: "The school is far, I go by bus.", grammar: ["远", "坐车"] }
+  - { chinese: "学校很远，我坐车去。", en: "The school is far, I go by bus.", grammar: ["远", "坐车"], gloss: { 坐: "to travel by; to take (a vehicle)" } }
   - { chinese: "这个东西太重了。", en: "This thing is too heavy.", grammar: ["重"] }
   - { chinese: "这个事很重要。", en: "This matter is very important.", grammar: ["重要", "事"] }
   - { chinese: "他的爱好是唱歌和打球。", en: "His hobbies are singing and playing ball.", grammar: ["爱好", "打球"] }
@@ -223,7 +223,7 @@ sentences:
   - { chinese: "我看到那个人回来了。", en: "I saw that person come back.", grammar: ["回来"], token_pinyin: { 个: "ge" } }
   - { chinese: "他出来了，我们进去吧。", en: "He came out, let's go in.", grammar: ["出来 / 进去"] }
   - { chinese: "他送我回家。", en: "He walks me home.", grammar: ["送", "回家"] }
-  - { chinese: "对，这是对的，那个是错的。", en: "Right, this is correct, that one is wrong.", grammar: ["对 / 错"] }
+  - { chinese: "对，这是对的，那个是错的。", en: "Right, this is correct, that one is wrong.", grammar: ["对 / 错"], gloss: { 对: "right; correct" } }
 
   # —— 覆盖补充 ——
   - { chinese: "请到这儿来，别去那儿。", en: "Please come here, don't go there.", grammar: ["这儿 / 那儿", "别"], topic: "location" }
@@ -257,17 +257,17 @@ sentences:
   - { chinese: "我从家来，去过北京。", en: "I came from home, and have been to Beijing.", grammar: ["从", "过"], topic: "transport", token_pinyin: { 过: "guo" } }
   - { chinese: "还有一个人没来。", en: "There is still one more person who hasn't come.", grammar: ["还有"], topic: "daily_actions", token_pinyin: { 个: "ge" } }
   - { chinese: "有些人喝茶，有的人喝水。", en: "Some people drink tea, some drink water.", grammar: ["有些 / 有的"], topic: "food" }
-  - { chinese: "请给我一点儿水。", en: "Please give me a little water.", grammar: ["一点儿"], topic: "food" }
+  - { chinese: "请给我一点儿水。", en: "Please give me a little water.", grammar: ["一点儿"], topic: "food", gloss: { 给: "to give" } }
   - { chinese: "别的东西我不要。", en: "I don't want the other things.", grammar: ["别的"], topic: "shopping" }
   - { chinese: "他的房子很大。", en: "His house is big.", grammar: ["房子"], topic: "objects_misc" }
   - { chinese: "车站在楼下。", en: "The station is downstairs.", grammar: ["车站"], topic: "location" }
-  - { chinese: "请给我一个杯子。", en: "Please give me a cup.", grammar: ["杯子"], topic: "objects_misc" }
+  - { chinese: "请给我一个杯子。", en: "Please give me a cup.", grammar: ["杯子"], topic: "objects_misc", gloss: { 给: "to give" } }
   - { chinese: "电视机要用电。", en: "The TV needs electricity.", grammar: ["电视机", "电", "用"], topic: "objects_misc" }
   - { chinese: "我的书包里有课本。", en: "There is a textbook in my school bag.", grammar: ["书包"], topic: "school_work" }
   - { chinese: "这是什么地方？我们在这个地点见面。", en: "What place is this? Let's meet at this spot.", grammar: ["地方", "地点", "见面"], topic: "location", token_pinyin: { 地方: "dì fang" } }
   - { chinese: "他在国外学习。", en: "He studies abroad.", grammar: ["国外", "外"], topic: "school_work" }
   - { chinese: "我的电脑坏了。", en: "My computer is broken.", grammar: ["坏"], topic: "objects_misc" }
-  - { chinese: "这个不对。", en: "This is not right.", grammar: ["不对"], topic: "objects_misc" }
+  - { chinese: "这个不对。", en: "This is not right.", grammar: ["不对"], topic: "objects_misc", gloss: { 对: "right; correct" } }
   - { chinese: "他不大高。", en: "He is not very tall.", grammar: ["不大", "高"], topic: "identity" }
   - { chinese: "这个杯子是白的。", en: "This cup is white.", grammar: ["白"], topic: "objects_misc" }
   - { chinese: "一元有十毛。", en: "One yuan is ten jiao.", grammar: ["元", "毛"], topic: "numbers" }
@@ -289,7 +289,7 @@ sentences:
   - { chinese: "你什么时候来？", en: "When are you coming?", grammar: ["时候"], topic: "time" }
   - { chinese: "今天的日期是几号？", en: "What is today's date?", grammar: ["日期"], topic: "time" }
   - { chinese: "他有病，要去看病。", en: "He is ill and needs to see a doctor.", grammar: ["病"], topic: "weather_state" }
-  - { chinese: "请给我票。", en: "Please give me the ticket.", grammar: ["票"], topic: "transport" }
+  - { chinese: "请给我票。", en: "Please give me the ticket.", grammar: ["票"], topic: "transport", gloss: { 给: "to give" } }
   - { chinese: "爷爷很老了。", en: "Grandpa is very old.", grammar: ["老"], topic: "family" }
   - { chinese: "行，我们走吧。", en: "Okay, let's go.", grammar: ["行"], topic: "daily_actions" }
   - { chinese: "现在是零点。", en: "It is midnight now.", grammar: ["零"], topic: "time" }

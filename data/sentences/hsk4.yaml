@@ -6,20 +6,20 @@ sentences:
   - { chinese: "阿姨和叔叔都来参加婚礼了。", en: "Auntie and uncle both came to the wedding.", grammar: [] }
   - { chinese: "大爷和大妈在操场上散步。", en: "The old couple stroll on the sports ground.", grammar: [] }
   - { chinese: "新郎和新娘都很激动。", en: "The bride and groom are both excited.", grammar: [] }
-  - { chinese: "这对夫妻是我的好友。", en: "This couple are my good friends.", grammar: [] }
-  - { chinese: "那对夫妇有一个宝宝。", en: "That couple have a baby.", grammar: [] }
+  - { chinese: "这对夫妻是我的好友。", en: "This couple are my good friends.", grammar: [], gloss: { 对: "classifier for couples and pairs" } }
+  - { chinese: "那对夫妇有一个宝宝。", en: "That couple have a baby.", grammar: [], gloss: { 对: "classifier for couples and pairs" } }
   - { chinese: "他的妻子是一名护士。", en: "His wife is a nurse.", grammar: [] }
   - { chinese: "我丈夫是一位律师。", en: "My husband is a lawyer.", grammar: [] }
   - { chinese: "老公，帮我拿一下伞。", en: "Honey, hand me the umbrella.", grammar: [] }
   - { chinese: "他老婆是公司的会计。", en: "His wife is the company's accountant.", grammar: [], token_pinyin: { 老婆: "lǎo po" } }
   - { chinese: "教授正在给研究生上课。", en: "The professor is teaching graduate students.", grammar: [] }
-  - { chinese: "导游带我们参观了老街道。", en: "The guide showed us the old streets.", grammar: [] }
+  - { chinese: "导游带我们参观了老街道。", en: "The guide showed us the old streets.", grammar: [], gloss: { 带: "to lead; to take (sb somewhere)" } }
   - { chinese: "售货员向顾客推销产品。", en: "The salesclerk promotes products to customers.", grammar: [] }
   - { chinese: "法官在法院工作。", en: "Judges work in court.", grammar: [] }
   - { chinese: "秘书替我回复了邮件。", en: "The secretary replied to the email for me.", grammar: [] }
   - { chinese: "总统和总理出席了大会。", en: "The president and premier attended the assembly.", grammar: [] }
-  - { chinese: "主席在会上发言。", en: "The chairman spoke at the meeting.", grammar: [] }
-  - { chinese: "外交官会说几种外文。", en: "The diplomat speaks several foreign languages.", grammar: [] }
+  - { chinese: "主席在会上发言。", en: "The chairman spoke at the meeting.", grammar: [], gloss: { 会: "meeting" } }
+  - { chinese: "外交官会说几种外文。", en: "The diplomat speaks several foreign languages.", grammar: [], gloss: { 几: "a few; several" } }
   - { chinese: "战士和士兵们很英勇。", en: "The soldiers are heroic.", grammar: [] }
   - { chinese: "那个小伙子是个帅哥。", en: "That young man is handsome.", grammar: [] }
   - { chinese: "男士和女士们，晚上好！", en: "Ladies and gentlemen, good evening!", grammar: [] }
@@ -73,7 +73,7 @@ sentences:
   - { chinese: "他买了一系列的书。", en: "He bought a series of books.", grammar: [] }
   - { chinese: "工资比去年高了一倍。", en: "Pay doubled from last year.", grammar: [] }
   - { chinese: "三分之一的学生参加了运动会。", en: "A third of the students joined the sports meet.", grammar: [] }
-  - { chinese: "这个项目总共花了三年。", en: "The project took three years in total.", grammar: [] }
+  - { chinese: "这个项目总共花了三年。", en: "The project took three years in total.", grammar: [], gloss: { 花: "to spend (time, money)" } }
   - { chinese: "我去过那里多次。", en: "I've been there many times.", grammar: [], token_pinyin: { 过: "guo" } }
   - { chinese: "他在国外生活了多年。", en: "He lived abroad for many years.", grammar: [] }
   - { chinese: "一根吸管、一卷纸。", en: "A straw and a roll of paper.", grammar: [], token_pinyin: { 一: "yì", 卷: "juǎn" } }
@@ -82,8 +82,8 @@ sentences:
   - { chinese: "商店里有多种多样的商品。", en: "The store has a wide variety of goods.", grammar: [] }
   - { chinese: "其余的人在外面等。", en: "The rest wait outside.", grammar: [] }
   - { chinese: "这是世界上最长的桥之一。", en: "One of the longest bridges in the world.", grammar: [], token_pinyin: { 长: "cháng" } }
-  - { chinese: "下了一阵雨。", en: "There was a spell of rain.", grammar: [] }
-  - { chinese: "一袋米、一箱水果。", en: "A bag of rice and a box of fruit.", grammar: [] }
+  - { chinese: "下了一阵雨。", en: "There was a spell of rain.", grammar: [], gloss: { 下: "(of rain, snow etc) to fall" } }
+  - { chinese: "一袋米、一箱水果。", en: "A bag of rice and a box of fruit.", grammar: [], gloss: { 米: "uncooked rice; rice" } }
   - { chinese: "这个县有十万户人家。", en: "This county has 100,000 households.", grammar: [], token_pinyin: { 人家: "rén jiā" } }
 
   # —— 时间与日期 ——
@@ -116,13 +116,13 @@ sentences:
   - { chinese: "半夜他突然醒了。", en: "He suddenly woke at midnight.", grammar: [] }
   - { chinese: "我做梦梦见了大海。", en: "I dreamed of the sea.", grammar: [] }
   - { chinese: "他抱着宝宝上楼。", en: "He carried the baby upstairs.", grammar: [] }
-  - { chinese: "戴上帽子和手套再出门。", en: "Put on your hat and gloves before going out.", grammar: [], token_pinyin: { 上: "shàng" } }
-  - { chinese: "天冷了，穿上毛衣和外套。", en: "It's cold—put on your sweater and coat.", grammar: [], token_pinyin: { 上: "shàng" } }
+  - { chinese: "戴上帽子和手套再出门。", en: "Put on your hat and gloves before going out.", grammar: [], token_pinyin: { 上: "shàng" }, gloss: { 上: "(after a verb) on; onto; down on" } }
+  - { chinese: "天冷了，穿上毛衣和外套。", en: "It's cold—put on your sweater and coat.", grammar: [], token_pinyin: { 上: "shàng" }, gloss: { 上: "(after a verb) on; onto; down on" } }
   - { chinese: "她脱了围巾和外套。", en: "She took off her scarf and coat.", grammar: [] }
   - { chinese: "他随手关了门。", en: "He closed the door casually.", grammar: [] }
   - { chinese: "我步行去邮局寄包裹。", en: "I walk to the post office to mail a parcel.", grammar: [] }
   - { chinese: "快递明天上门取货。", en: "The courier picks up tomorrow.", grammar: [] }
-  - { chinese: "他弯下腰摸了摸小狗的脑袋。", en: "He bent down and patted the puppy's head.", grammar: [] }
+  - { chinese: "他弯下腰摸了摸小狗的脑袋。", en: "He bent down and patted the puppy's head.", grammar: [], gloss: { 下: "down" } }
   - { chinese: "别使劲拉，会断的。", en: "Don't pull hard; it'll snap.", grammar: [] }
   - { chinese: "他把纸折了一下，贴在墙上。", en: "He folded the paper and stuck it on the wall.", grammar: ["把字句"] }
   - { chinese: "请把姓名填在括号里。", en: "Fill your name in the brackets.", grammar: ["把字句"] }
@@ -134,11 +134,11 @@ sentences:
   - { chinese: "深呼吸，放松一下。", en: "Breathe deeply and relax.", grammar: [] }
   - { chinese: "他靠在窗子旁边看风景。", en: "He leaned by the window enjoying the view.", grammar: [] }
   - { chinese: "手机没电了，用充电器充电。", en: "Phone died—charge it with the charger.", grammar: [] }
-  - { chinese: "我戴上耳机听音乐。", en: "I put on earphones to listen to music.", grammar: [], token_pinyin: { 上: "shàng" } }
+  - { chinese: "我戴上耳机听音乐。", en: "I put on earphones to listen to music.", grammar: [], token_pinyin: { 上: "shàng" }, gloss: { 上: "(after a verb) on; onto; down on" } }
   - { chinese: "输入密码才能登录网络。", en: "Enter the password to log in.", grammar: [] }
   - { chinese: "请把资料下载下来。", en: "Please download the materials.", grammar: ["把字句"], token_pinyin: { 下载: "xià zài" } }
   - { chinese: "把文件复制一份。", en: "Make a copy of the file.", grammar: ["把字句"] }
-  - { chinese: "我们加个微信吧。", en: "Let's add each other on WeChat.", grammar: [] }
+  - { chinese: "我们加个微信吧。", en: "Let's add each other on WeChat.", grammar: [], gloss: { 信: "(in 微信) WeChat" } }
   - { chinese: "我把网址记在本子上。", en: "I noted the URL in my notebook.", grammar: ["把字句"] }
   - { chinese: "他在网络上寻找资料。", en: "He searches for materials online.", grammar: [] }
   - { chinese: "系统正在统计数据。", en: "The system is compiling statistics.", grammar: [] }
@@ -149,12 +149,12 @@ sentences:
   - { chinese: "毕业生们在找工作。", en: "Graduates are job hunting.", grammar: [] }
   - { chinese: "我的本科专业是医学。", en: "My undergrad major is medicine.", grammar: [] }
   - { chinese: "他拿到了奖学金。", en: "He won a scholarship.", grammar: [], token_pinyin: { 了: "le" } }
-  - { chinese: "这学期我修了二十个学分。", en: "I took 20 credits this term.", grammar: [] }
+  - { chinese: "这学期我修了二十个学分。", en: "I took 20 credits this term.", grammar: [], gloss: { 修: "to study; to take (credits)" } }
   - { chinese: "新学年有新的课程。", en: "The new school year brings new courses.", grammar: [] }
   - { chinese: "他的学问很深，学术水平很高。", en: "He is deeply learned with high academic level.", grammar: [], token_pinyin: { 学问: "xué wen" } }
   - { chinese: "我的口语和词汇都需要提高。", en: "My speaking and vocabulary need work.", grammar: [] }
   - { chinese: "汉语的语法和语音都不容易。", en: "Chinese grammar and pronunciation aren't easy.", grammar: [] }
-  - { chinese: "考试及格了，答案都对。", en: "I passed; the answers were right.", grammar: [] }
+  - { chinese: "考试及格了，答案都对。", en: "I passed; the answers were right.", grammar: [], gloss: { 对: "right; correct" } }
   - { chinese: "请把试卷交上来。", en: "Hand in your papers.", grammar: ["把字句"] }
   - { chinese: "老师点名的时候请举手。", en: "Raise your hand at roll call.", grammar: [] }
   - { chinese: "他参加了口语培训班。", en: "He joined a speaking class.", grammar: [] }
@@ -163,14 +163,14 @@ sentences:
   - { chinese: "他被大学录取了。", en: "He was admitted to university.", grammar: ["被字句"] }
   - { chinese: "我申请了国外的研究生。", en: "I applied for grad school abroad.", grammar: [] }
   - { chinese: "面试前先准备好简历。", en: "Prepare your résumé before the interview.", grammar: [] }
-  - { chinese: "他给了我一张名片。", en: "He gave me a business card.", grammar: [] }
+  - { chinese: "他给了我一张名片。", en: "He gave me a business card.", grammar: [], gloss: { 给: "to give" } }
   - { chinese: "我们和公司订了合同。", en: "We signed a contract with the company.", grammar: [] }
   - { chinese: "买东西记得要发票。", en: "Remember to ask for a receipt.", grammar: [] }
   - { chinese: "他这个月拿了奖金。", en: "He got a bonus this month.", grammar: [] }
   - { chinese: "公司的待遇不错。", en: "The company's benefits are good.", grammar: [] }
   - { chinese: "他天天加班，负担很重。", en: "He works overtime daily; the burden is heavy.", grammar: [] }
   - { chinese: "他失业了，但没有失望。", en: "He lost his job but not hope.", grammar: [] }
-  - { chinese: "那家企业倒闭了。", en: "That enterprise went under.", grammar: [] }
+  - { chinese: "那家企业倒闭了。", en: "That enterprise went under.", grammar: [], gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "公司破产的消息是真的。", en: "The bankruptcy news is true.", grammar: [] }
   - { chinese: "他担任项目的负责人。", en: "He serves as project lead.", grammar: [], token_pinyin: { 的: "de" } }
   - { chinese: "我要向领导汇报工作。", en: "I must report to the leadership.", grammar: [] }
@@ -204,7 +204,7 @@ sentences:
   - { chinese: "他手里拿着一张地图。", en: "He holds a map in his hand.", grammar: [] }
   - { chinese: "台上的演员，眼里都是光。", en: "The actors on stage have bright eyes.", grammar: [] }
   - { chinese: "途中我们在加油站休息。", en: "We rested at a gas station en route.", grammar: [] }
-  - { chinese: "上台阶的时候慢一点儿。", en: "Take the steps slowly.", grammar: [] }
+  - { chinese: "上台阶的时候慢一点儿。", en: "Take the steps slowly.", grammar: [], gloss: { 上: "to go up; to climb" } }
   - { chinese: "五公里以内免费送货。", en: "Free delivery within 5 km.", grammar: [] }
   - { chinese: "吃饭之前、之后都要洗手。", en: "Wash hands before and after meals.", grammar: [] }
   - { chinese: "两座山之间有一个县。", en: "A county lies between two mountains.", grammar: [] }
@@ -213,7 +213,7 @@ sentences:
 
   # —— 出行与交通 ——
   - { chinese: "航班晚点了两个小时。", en: "The flight was delayed two hours.", grammar: [] }
-  - { chinese: "我坐高铁去，比大巴快。", en: "I'll take high-speed rail—faster than the bus.", grammar: [] }
+  - { chinese: "我坐高铁去，比大巴快。", en: "I'll take high-speed rail—faster than the bus.", grammar: [], gloss: { 坐: "to travel by; to take (a vehicle)" } }
   - { chinese: "列车即将到站。", en: "The train is arriving.", grammar: [] }
   - { chinese: "轮船在海上慢慢地开。", en: "The ship sails slowly on the sea.", grammar: [], token_pinyin: { 地: "de" } }
   - { chinese: "巴士上人很多。", en: "The bus is crowded.", grammar: [] }
@@ -231,21 +231,21 @@ sentences:
 
   # —— 购物与钱 ——
   - { chinese: "百货大楼在做促销。", en: "The department store is running promotions.", grammar: [] }
-  - { chinese: "这件外套打八折。", en: "This coat is 20% off.", grammar: [] }
+  - { chinese: "这件外套打八折。", en: "This coat is 20% off.", grammar: [], gloss: { 打: "to give (a discount)", 折: "discount; one tenth (八折 = 20% off)" } }
   - { chinese: "特价商品不能退。", en: "Sale items can't be returned.", grammar: [] }
-  - { chinese: "名牌儿的质量的确好。", en: "Brand-name quality is indeed good.", grammar: [] }
+  - { chinese: "名牌儿的质量的确好。", en: "Brand-name quality is indeed good.", grammar: [], gloss: { 名: "famous; well-known", 牌: "brand" } }
   - { chinese: "二手车比新车便宜得多。", en: "Used cars are much cheaper.", grammar: [], token_pinyin: { 得: "de" } }
   - { chinese: "他购买了一台新型冰箱。", en: "He bought a new-model fridge.", grammar: [] }
   - { chinese: "黄金和宝石都很贵。", en: "Gold and gems are pricey.", grammar: [] }
   - { chinese: "汇率变了，外汇要注意风险。", en: "Rates changed—mind forex risk.", grammar: [] }
   - { chinese: "银行的利息不高。", en: "Bank interest is low.", grammar: [] }
   - { chinese: "投资有风险，收益不保证。", en: "Investment has risks; returns aren't guaranteed.", grammar: [] }
-  - { chinese: "过年的时候，大人给孩子红包。", en: "Adults give kids red envelopes at New Year.", grammar: [] }
+  - { chinese: "过年的时候，大人给孩子红包。", en: "Adults give kids red envelopes at New Year.", grammar: [], gloss: { 给: "to give" } }
   - { chinese: "发票在我的口袋里。", en: "Put the receipt in your pocket.", grammar: ["把字句"] }
-  - { chinese: "这家店主要销售数码产品。", en: "This shop mainly sells digital products.", grammar: [] }
+  - { chinese: "这家店主要销售数码产品。", en: "This shop mainly sells digital products.", grammar: [], gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "供应不够，价格上升。", en: "Short supply pushes prices up.", grammar: [] }
   - { chinese: "商品的种类很多。", en: "Many kinds of goods.", grammar: [] }
-  - { chinese: "顾客投诉了这家店的服务。", en: "A customer complained about the service.", grammar: [] }
+  - { chinese: "顾客投诉了这家店的服务。", en: "A customer complained about the service.", grammar: [], gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "先确认型号和尺寸再买。", en: "Confirm model and size before buying.", grammar: [] }
   - { chinese: "这个套餐很实用，也不贵。", en: "This set meal is practical and cheap.", grammar: [] }
   - { chinese: "货到了，请确认收货。", en: "Goods arrived; please confirm receipt.", grammar: [], token_pinyin: { 了: "le" } }
@@ -270,7 +270,7 @@ sentences:
   - { chinese: "南方的春天很潮湿。", en: "Southern springs are humid.", grammar: [] }
   - { chinese: "房间里又暗又冷。", en: "The room is dark and cold.", grammar: [] }
   - { chinese: "冰雪化了，地面很湿。", en: "Ice and snow melted; the ground is wet.", grammar: [] }
-  - { chinese: "湖面很平静，湖水很浅。", en: "The lake is calm and shallow.", grammar: [] }
+  - { chinese: "湖面很平静，湖水很浅。", en: "The lake is calm and shallow.", grammar: [], gloss: { 面: "surface" } }
   - { chinese: "夜里很宁静。", en: "The night is tranquil.", grammar: [] }
   - { chinese: "天气预报说气温下降。", en: "Forecast says temperatures will fall.", grammar: [] }
   - { chinese: "气温降了，多穿衣服。", en: "It cooled down; dress warmly.", grammar: [] }
@@ -441,7 +441,7 @@ sentences:
   - { chinese: "请做填空题。", en: "Do the fill-in-the-blank questions.", grammar: [], topic: "school_work" }
   - { chinese: "这是大众喜爱的节目。", en: "A show the public loves.", grammar: [], topic: "sports_leisure" }
   - { chinese: "小区里有大型活动。", en: "A big event in the neighborhood.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "我们开了一个小型会议。", en: "We held a small meeting.", grammar: [], topic: "school_work" }
+  - { chinese: "我们开了一个小型会议。", en: "We held a small meeting.", grammar: [], topic: "school_work", gloss: { 开: "to hold (a meeting, party etc)" } }
   - { chinese: "他们大多是学生。", en: "Most of them are students.", grammar: [], topic: "identity" }
   - { chinese: "大规模的建设开始了。", en: "Large-scale construction began.", grammar: [], topic: "location" }
   - { chinese: "王先生和夫人都来了。", en: "Mr. Wang and his wife both came.", grammar: [], topic: "greetings" }
@@ -557,7 +557,7 @@ sentences:
   - { chinese: "他对政治很感兴趣。", en: "He is interested in politics.", grammar: [], topic: "feelings" }
   - { chinese: "打败了敌人。", en: "The enemy was defeated.", grammar: [], topic: "objects_misc" }
   - { chinese: "这是一个教训。", en: "This is a lesson.", grammar: [], topic: "feelings" }
-  - { chinese: "会开完了，大家散了。", en: "The meeting ended and everyone dispersed.", grammar: [], topic: "school_work" }
+  - { chinese: "会开完了，大家散了。", en: "The meeting ended and everyone dispersed.", grammar: [], topic: "school_work", gloss: { 开: "to hold (a meeting, party etc)", 会: "meeting" } }
   - { chinese: "这块地方很平。", en: "This spot is flat.", grammar: [], topic: "location", token_pinyin: { 地方: "dì fang" } }
   - { chinese: "房间里没有人。", en: "placeholder-p3", grammar: [], topic: "location" }
   - { chinese: "去不去都无所谓。", en: "It doesn't matter whether I go.", grammar: [], topic: "feelings" }
@@ -594,7 +594,7 @@ sentences:
   - { chinese: "他做了一个飞机模型。", en: "He made a plane model.", grammar: [], topic: "sports_leisure" }
   - { chinese: "此外，还有一个问题。", en: "Besides, there's one more issue.", grammar: [], topic: "questions" }
   - { chinese: "此人我不认识。", en: "I don't know this person.", grammar: [], topic: "identity" }
-  - { chinese: "两队的比分是二比一。", en: "The score is 2-1.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "两队的比分是二比一。", en: "The score is 2-1.", grammar: [], topic: "sports_leisure", gloss: { 比: "to (in a score)" } }
   - { chinese: "孩子拿着一个气球。", en: "The child holds a balloon.", grammar: [], topic: "sports_leisure" }
   - { chinese: "我要去银行汇钱。", en: "I'll go to the bank to remit money.", grammar: [], topic: "shopping" }
   - { chinese: "这条江很长。", en: "This river is long.", grammar: [], topic: "nature", token_pinyin: { 长: "cháng" } }
@@ -607,7 +607,7 @@ sentences:
   - { chinese: "他去医院治疗。", en: "He goes to hospital for treatment.", grammar: [], topic: "health_body" }
   - { chinese: "我们要懂法，也要守法。", en: "Know the law and obey it.", grammar: [], topic: "objects_misc" }
   - { chinese: "法律面前人人平等。", en: "All are equal before the law.", grammar: [], topic: "objects_misc" }
-  - { chinese: "他流下了泪。", en: "He shed tears.", grammar: [], topic: "feelings" }
+  - { chinese: "他流下了泪。", en: "He shed tears.", grammar: [], topic: "feelings", gloss: { 下: "down" } }
   - { chinese: "这个故事流传了很久。", en: "This story spread for ages.", grammar: [], topic: "objects_misc" }
   - { chinese: "老师测了我们的听力。", en: "The teacher tested our listening.", grammar: [], topic: "school_work" }
   - { chinese: "明天有一个测试。", en: "There's a test tomorrow.", grammar: [], topic: "school_work" }
@@ -624,7 +624,7 @@ sentences:
   - { chinese: "比赛非常激烈。", en: "The match was fierce.", grammar: [], topic: "sports_leisure" }
   - { chinese: "舞台的灯光很美。", en: "The stage lights are beautiful.", grammar: [], topic: "sports_leisure" }
   - { chinese: "他有点儿烦。", en: "He is a bit annoyed.", grammar: [], topic: "feelings" }
-  - { chinese: "水烧开了。", en: "The water boiled.", grammar: [], topic: "food" }
+  - { chinese: "水烧开了。", en: "The water boiled.", grammar: [], topic: "food", gloss: { 开: "to boil" } }
   - { chinese: "然而，他一直坚持。", en: "placeholder-p6", grammar: [], topic: "feelings" }
   - { chinese: "他的技术很熟练。", en: "His skills are proficient.", grammar: [], topic: "school_work" }
   - { chinese: "汽车需要燃料。", en: "Cars need fuel.", grammar: [], topic: "transport" }
@@ -646,9 +646,9 @@ sentences:
   - { chinese: "这个厕所分男女。", en: "This restroom is divided by gender.", grammar: [], topic: "location" }
   - { chinese: "我有一个疑问。", en: "I have a question.", grammar: [], topic: "questions" }
   - { chinese: "老人在山里疗养。", en: "The elder recuperates in the mountains.", grammar: [], topic: "health_body" }
-  - { chinese: "他登上了高山。", en: "He climbed the high mountain.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "他登上了高山。", en: "He climbed the high mountain.", grammar: [], topic: "sports_leisure", gloss: { 上: "(after a verb) up; onto" } }
   - { chinese: "请先登记姓名。", en: "Register your name first.", grammar: [], topic: "school_work" }
-  - { chinese: "请把盖子盖上。", en: "Put the lid on.", grammar: ["把字句"], topic: "daily_actions", token_pinyin: { 上: "shàng" } }
+  - { chinese: "请把盖子盖上。", en: "Put the lid on.", grammar: ["把字句"], topic: "daily_actions", token_pinyin: { 上: "shàng" }, gloss: { 上: "(after a verb) closed; shut" } }
   - { chinese: "盘子里放着水果。", en: "Fruit is on the plate.", grammar: [], topic: "food" }
   - { chinese: "他的态度正好相反。", en: "His attitude is the opposite.", grammar: [], topic: "feelings" }
   - { chinese: "他们相处得很好。", en: "They get along well.", grammar: [], topic: "identity" }
@@ -704,7 +704,7 @@ sentences:
   - { chinese: "而这，正是问题所在。", en: "And this is exactly the problem.", grammar: [], topic: "questions" }
   - { chinese: "他不是老师，而是学生。", en: "He isn't a teacher but a student.", grammar: [], topic: "identity" }
   - { chinese: "周末朋友们聚一聚。", en: "Friends gather on weekends.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "我们开了一个聚会。", en: "We had a party.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "我们开了一个聚会。", en: "We had a party.", grammar: [], topic: "sports_leisure", gloss: { 开: "to hold (a meeting, party etc)" } }
   - { chinese: "这块肉很肥。", en: "This meat is fatty.", grammar: [], topic: "food" }
   - { chinese: "照片的背景是大海。", en: "The photo's background is the sea.", grammar: [], topic: "sports_leisure" }
   - { chinese: "他自己一个人来的。", en: "He came by himself.", grammar: [], topic: "identity", token_pinyin: { 个: "ge" } }
@@ -712,7 +712,7 @@ sentences:
   - { chinese: "这块布是红色的。", en: "This cloth is red in color.", grammar: [], topic: "shopping" }
   - { chinese: "秋天的色彩很美。", en: "Autumn colors are beautiful.", grammar: [], topic: "nature" }
   - { chinese: "要节省用电。", en: "Save electricity.", grammar: [], topic: "objects_misc" }
-  - { chinese: "他获得了第一名。", en: "He won first place.", grammar: [], topic: "sports_leisure", token_pinyin: { 一: "yī" } }
+  - { chinese: "他获得了第一名。", en: "He won first place.", grammar: [], topic: "sports_leisure", token_pinyin: { 一: "yī" }, gloss: { 名: "place (in a ranking)" } }
   - { chinese: "从网上获取信息。", en: "Get information online.", grammar: [], topic: "objects_misc" }
   - { chinese: "他获奖了。", en: "He won an award.", grammar: [], topic: "sports_leisure" }
   - { chinese: "商店九点开始营业。", en: "The shop opens at nine.", grammar: [], topic: "shopping" }
@@ -729,7 +729,7 @@ sentences:
   - { chinese: "他在电影里演一个角色。", en: "He plays a role in the film.", grammar: [], topic: "sports_leisure" }
   - { chinese: "老师解释了这个词。", en: "The teacher explained the word.", grammar: [], topic: "school_work" }
   - { chinese: "别在背后议论别人。", en: "Don't gossip about others.", grammar: [], topic: "feelings" }
-  - { chinese: "历史上记载了这件事。", en: "History records this event.", grammar: [], topic: "objects_misc" }
+  - { chinese: "历史上记载了这件事。", en: "History records this event.", grammar: [], topic: "objects_misc", gloss: { 上: "in terms of; in" } }
   - { chinese: "他做事很讲究。", en: "He is particular about things.", grammar: [], topic: "feelings" }
   - { chinese: "请把闹钟设置好。", en: "Set the alarm.", grammar: ["把字句"], topic: "daily_actions" }
   - { chinese: "做生意要讲诚信。", en: "Business needs good faith.", grammar: [], topic: "shopping" }
@@ -746,7 +746,7 @@ sentences:
   - { chinese: "大家赞赏他的勇气。", en: "Everyone admires his courage.", grammar: [], topic: "feelings" }
   - { chinese: "努力才能赢得成功。", en: "Effort earns success.", grammar: [], topic: "feelings" }
   - { chinese: "这是未来的趋势。", en: "This is the future trend.", grammar: [], topic: "objects_misc" }
-  - { chinese: "两地的距离很远。", en: "The two places are far apart.", grammar: [], topic: "transport" }
+  - { chinese: "两地的距离很远。", en: "The two places are far apart.", grammar: [], topic: "transport", gloss: { 地: "place" } }
   - { chinese: "请出示身份证。", en: "Please show your ID.", grammar: [], topic: "transport" }
   - { chinese: "轮子在转动。", en: "The wheels are turning.", grammar: [], topic: "objects_misc", token_pinyin: { 转动: "zhuàn dòng" } }
   - { chinese: "请转告他。", en: "Please pass the word to him.", grammar: [], topic: "greetings" }
@@ -758,7 +758,7 @@ sentences:
   - { chinese: "他迅速跑开了。", en: "He ran off quickly.", grammar: [], topic: "daily_actions" }
   - { chinese: "这样做有点儿过分。", en: "This is a bit excessive.", grammar: [], topic: "feelings" }
   - { chinese: "运动员们在训练。", en: "Athletes are training.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "祝你好运气！", en: "Good luck to you!", grammar: [], topic: "greetings" }
+  - { chinese: "祝你好运气！", en: "Good luck to you!", grammar: [], topic: "greetings", gloss: { 气: "(in 运气) luck; fortune" } }
   - { chinese: "要学会运用知识。", en: "Learn to apply knowledge.", grammar: [], topic: "school_work" }
   - { chinese: "这批货是进口的。", en: "This batch is imported.", grammar: [], topic: "shopping" }
   - { chinese: "情况很迫切。", en: "The situation is urgent.", grammar: [], topic: "feelings" }
@@ -791,7 +791,7 @@ sentences:
   - { chinese: "这里限制车辆。", en: "placeholder-p12", grammar: [], topic: "transport" }
   - { chinese: "两个房间中间有一面墙。", en: "placeholder-p13", grammar: [], topic: "location" }
   - { chinese: "把两个位置隔开。", en: "Separate the two spots.", grammar: ["把字句"], topic: "location" }
-  - { chinese: "出错误在所难免。", en: "Mistakes are inevitable.", grammar: [], topic: "feelings" }
+  - { chinese: "出错误在所难免。", en: "Mistakes are inevitable.", grammar: [], topic: "feelings", gloss: { 所: "(in 在所难免) that which" } }
   - { chinese: "青春是美好的。", en: "Youth is beautiful.", grammar: [], topic: "feelings" }
   - { chinese: "他面临一个选择。", en: "He faces a choice.", grammar: [], topic: "feelings" }
   - { chinese: "这不是金子，是玉。", en: "placeholder-p14", grammar: [], topic: "objects_misc", token_pinyin: { 不: "bù" } }
