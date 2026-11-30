@@ -547,19 +547,19 @@ sentences:
   - { chinese: "请描写一下这个地方。", en: "Please describe this place.", grammar: [], topic: "school_work", token_pinyin: { 地方: "dì fang" } }
   - { chinese: "他描述了当时的情景。", en: "He described the scene then.", grammar: [], topic: "feelings", token_pinyin: { 当时: "dāng shí", 了: "le" } }
   - { chinese: "别把东西乱摆。", en: "Don't scatter things around.", grammar: ["把字句"], topic: "daily_actions" }
-  - { chinese: "树在风中摆动。", en: "placeholder-p1", grammar: [], topic: "nature" }
+  - { chinese: "树在风中摆动。", en: "The tree is swaying in the wind.", grammar: [], topic: "nature" }
   - { chinese: "他终于摆脱了压力。", en: "He finally shook off his worries.", grammar: [], topic: "feelings" }
   - { chinese: "我把借的钱收回了。", en: "I got back the money I lent.", grammar: ["把字句"], topic: "shopping" }
   - { chinese: "今年收获很大。", en: "The harvest is great this year.", grammar: [], topic: "feelings" }
   - { chinese: "情况改善了。", en: "The situation improved.", grammar: [], topic: "objects_misc" }
   - { chinese: "请改正这个错误。", en: "Please correct this mistake.", grammar: [], topic: "school_work" }
-  - { chinese: "政府发布了通知。", en: "placeholder-p2", grammar: [], topic: "objects_misc" }
+  - { chinese: "政府发布了通知。", en: "The government has issued a notice.", grammar: [], topic: "objects_misc" }
   - { chinese: "他对政治很感兴趣。", en: "He is interested in politics.", grammar: [], topic: "feelings" }
   - { chinese: "打败了敌人。", en: "The enemy was defeated.", grammar: [], topic: "objects_misc" }
   - { chinese: "这是一个教训。", en: "This is a lesson.", grammar: [], topic: "feelings" }
   - { chinese: "会开完了，大家散了。", en: "The meeting ended and everyone dispersed.", grammar: [], topic: "school_work", gloss: { 开: "to hold (a meeting, party etc)", 会: "meeting" } }
   - { chinese: "这块地方很平。", en: "This spot is flat.", grammar: [], topic: "location", token_pinyin: { 地方: "dì fang" } }
-  - { chinese: "房间里没有人。", en: "placeholder-p3", grammar: [], topic: "location" }
+  - { chinese: "房间里没有人。", en: "There is no one in the room.", grammar: [], topic: "location" }
   - { chinese: "去不去都无所谓。", en: "It doesn't matter whether I go.", grammar: [], topic: "feelings" }
   - { chinese: "一个人在家很无聊。", en: "Home alone is boring.", grammar: [], topic: "feelings", token_pinyin: { 个: "ge" } }
   - { chinese: "无论如何都要完成。", en: "Finish it no matter what.", grammar: [], topic: "feelings" }
@@ -580,9 +580,9 @@ sentences:
   - { chinese: "他未必会来。", en: "He may not come.", grammar: [], topic: "feelings" }
   - { chinese: "这是一个大机构。", en: "This is a big institution.", grammar: [], topic: "school_work" }
   - { chinese: "建房子需要材料。", en: "Building a house needs materials.", grammar: [], topic: "location" }
-  - { chinese: "地里的土很松。", en: "placeholder-p4", grammar: [], topic: "nature" }
+  - { chinese: "地里的土很松。", en: "The soil in the field is very loose.", grammar: [], topic: "nature" }
   - { chinese: "他极其认真。", en: "He is extremely earnest.", grammar: [], topic: "school_work" }
-  - { chinese: "这个词由两个字构成。", en: "placeholder-p5", grammar: [], topic: "school_work" }
+  - { chinese: "这个词由两个字构成。", en: "This word is made up of two characters.", grammar: [], topic: "school_work" }
   - { chinese: "这座桥的构造很复杂。", en: "The bridge's structure is complex.", grammar: [], topic: "location" }
   - { chinese: "秋天树上结满了果实。", en: "In autumn trees are full of fruit.", grammar: [], topic: "nature", token_pinyin: { 结: "jiē" } }
   - { chinese: "红灯是停车的标志。", en: "A red light is the stop sign.", grammar: [], topic: "transport" }
@@ -625,7 +625,7 @@ sentences:
   - { chinese: "舞台的灯光很美。", en: "The stage lights are beautiful.", grammar: [], topic: "sports_leisure" }
   - { chinese: "他有点儿烦。", en: "He is a bit annoyed.", grammar: [], topic: "feelings" }
   - { chinese: "水烧开了。", en: "The water boiled.", grammar: [], topic: "food", gloss: { 开: "to boil" } }
-  - { chinese: "然而，他一直坚持。", en: "placeholder-p6", grammar: [], topic: "feelings" }
+  - { chinese: "然而，他一直坚持。", en: "However, he has kept at it all along.", grammar: [], topic: "feelings" }
   - { chinese: "他的技术很熟练。", en: "His skills are proficient.", grammar: [], topic: "school_work" }
   - { chinese: "汽车需要燃料。", en: "Cars need fuel.", grammar: [], topic: "transport" }
   - { chinese: "垃圾在燃烧。", en: "The trash is burning.", grammar: [], topic: "nature" }
@@ -680,11 +680,11 @@ sentences:
   - { chinese: "这个符号是什么意思？", en: "What does this symbol mean?", grammar: [], topic: "questions" }
   - { chinese: "答案符合要求。", en: "The answer meets the requirement.", grammar: [], topic: "school_work" }
   - { chinese: "这类问题很常见。", en: "This type of problem is common.", grammar: [], topic: "questions" }
-  - { chinese: "这棵树很粗。", en: "placeholder-p7", grammar: [], topic: "nature" }
+  - { chinese: "这棵树很粗。", en: "This tree is very thick.", grammar: [], topic: "nature" }
   - { chinese: "他做事很粗心。", en: "He is careless.", grammar: [], topic: "feelings" }
   - { chinese: "两国关系紧密。", en: "The two countries are closely linked.", grammar: [], topic: "identity" }
   - { chinese: "我们约会去看电影。", en: "We date to watch a movie.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "这是纯天然的产品。", en: "placeholder-p8", grammar: [], topic: "shopping" }
+  - { chinese: "这是纯天然的产品。", en: "This is a purely natural product.", grammar: [], topic: "shopping" }
   - { chinese: "客人们纷纷到来。", en: "Guests arrive in succession.", grammar: [], topic: "greetings" }
   - { chinese: "这条线很细。", en: "This line is thin.", grammar: [], topic: "objects_misc" }
   - { chinese: "全国统一考试。", en: "A nationwide unified exam.", grammar: [], topic: "school_work" }
@@ -752,7 +752,7 @@ sentences:
   - { chinese: "请转告他。", en: "Please pass the word to him.", grammar: [], topic: "greetings" }
   - { chinese: "他被转移到别的医院。", en: "He was transferred to another hospital.", grammar: ["被字句"], topic: "health_body" }
   - { chinese: "他转身走了。", en: "He turned and left.", grammar: [], topic: "daily_actions" }
-  - { chinese: "别轻易改变主意。", en: "placeholder-p9", grammar: [], topic: "feelings" }
+  - { chinese: "别轻易改变主意。", en: "Don't change your mind lightly.", grammar: [], topic: "feelings" }
   - { chinese: "听音乐让人轻松。", en: "Music makes people relaxed.", grammar: [], topic: "feelings" }
   - { chinese: "同学们在辩论。", en: "The students are debating.", grammar: [], topic: "school_work" }
   - { chinese: "他迅速跑开了。", en: "He ran off quickly.", grammar: [], topic: "daily_actions" }
@@ -763,7 +763,7 @@ sentences:
   - { chinese: "这批货是进口的。", en: "This batch is imported.", grammar: [], topic: "shopping" }
   - { chinese: "情况很迫切。", en: "The situation is urgent.", grammar: [], topic: "feelings" }
   - { chinese: "他一生追求理想。", en: "He pursued his ideals all his life.", grammar: [], topic: "feelings" }
-  - { chinese: "这块塑料是透明的。", en: "placeholder-p10", grammar: [], topic: "objects_misc" }
+  - { chinese: "这块塑料是透明的。", en: "This piece of plastic is transparent.", grammar: [], topic: "objects_misc" }
   - { chinese: "天气逐步变热。", en: "It's gradually warming.", grammar: [], topic: "weather_state" }
   - { chinese: "他逐渐好了起来。", en: "He gradually recovered.", grammar: [], topic: "health_body" }
   - { chinese: "他收到了录取通知书。", en: "He got the admission letter.", grammar: [], topic: "school_work", token_pinyin: { 了: "le" } }
@@ -785,16 +785,16 @@ sentences:
   - { chinese: "别闹了，认真点儿。", en: "Stop fooling around; be serious.", grammar: [], topic: "feelings" }
   - { chinese: "他喜欢阅读。", en: "He likes reading.", grammar: [], topic: "sports_leisure" }
   - { chinese: "警察阻止了他。", en: "The police stopped him.", grammar: [], topic: "objects_misc" }
-  - { chinese: "大海和陆地都很美。", en: "placeholder-p11", grammar: [], topic: "nature" }
+  - { chinese: "大海和陆地都很美。", en: "The sea and the land are both beautiful.", grammar: [], topic: "nature" }
   - { chinese: "气温降低了。", en: "The temperature dropped.", grammar: [], topic: "weather_state" }
   - { chinese: "开空调降温。", en: "Turn on the AC to cool down.", grammar: [], topic: "weather_state" }
-  - { chinese: "这里限制车辆。", en: "placeholder-p12", grammar: [], topic: "transport" }
-  - { chinese: "两个房间中间有一面墙。", en: "placeholder-p13", grammar: [], topic: "location" }
+  - { chinese: "这里限制车辆。", en: "Vehicle access is restricted here.", grammar: [], topic: "transport" }
+  - { chinese: "两个房间中间有一面墙。", en: "There is a wall between the two rooms.", grammar: [], topic: "location" }
   - { chinese: "把两个位置隔开。", en: "Separate the two spots.", grammar: ["把字句"], topic: "location" }
   - { chinese: "出错误在所难免。", en: "Mistakes are inevitable.", grammar: [], topic: "feelings", gloss: { 所: "(in 在所难免) that which" } }
   - { chinese: "青春是美好的。", en: "Youth is beautiful.", grammar: [], topic: "feelings" }
   - { chinese: "他面临一个选择。", en: "He faces a choice.", grammar: [], topic: "feelings" }
-  - { chinese: "这不是金子，是玉。", en: "placeholder-p14", grammar: [], topic: "objects_misc", token_pinyin: { 不: "bù" } }
+  - { chinese: "这不是金子，是玉。", en: "This isn't gold; it's jade.", grammar: [], topic: "objects_misc", token_pinyin: { 不: "bù" } }
   - { chinese: "他顶着大雨回家。", en: "He went home braving the rain.", grammar: [], topic: "weather_state" }
   - { chinese: "这个项目很重要。", en: "This project is important.", grammar: [], topic: "school_work" }
   - { chinese: "天气预报可以预测天气。", en: "Forecasts predict the weather.", grammar: [], topic: "weather_state" }
@@ -811,7 +811,7 @@ sentences:
 
   # —— 覆盖补充（三） ——
   - { chinese: "这种类型的车很多。", en: "There are many cars of this type.", grammar: [], topic: "transport" }
-  - { chinese: "到处都在说这件事。", en: "placeholder-q1", grammar: [], topic: "objects_misc" }
+  - { chinese: "到处都在说这件事。", en: "People everywhere are talking about this.", grammar: [], topic: "objects_misc" }
   - { chinese: "他坐在最底下的台阶上。", en: "He sits on the bottom step.", grammar: [], topic: "location" }
   - { chinese: "这个办法很好，那个办法也可以。", en: "This way works; that way is fine too.", grammar: [], topic: "questions" }
   - { chinese: "他昨晚做了一个梦。", en: "He had a dream last night.", grammar: [], topic: "feelings" }
