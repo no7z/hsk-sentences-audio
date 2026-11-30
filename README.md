@@ -64,7 +64,7 @@ Grading follows the official *Chinese Proficiency Grading Standards for Internat
 ### Known limits
 
 - **Glosses at levels 1–6** take the first dictionary entry for a word, so some do not fit the sentence (for example 坐 as a surname) and some are empty. The 7–9 band matches glosses to the reading, but not always to the sense.
-- **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. At levels 1–6 the two speeds were synthesized separately, so the slow take is not always much slower, and in 357 sentences it is shorter than the normal one.
+- **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. The slow take is the normal take at 0.8× speed (about 24% longer), so it inherits that take's pronunciation and pace. At levels 1–6 the original PCM was not kept, so the slow MP3 is made from the normal MP3. See the [slow-audio notes](docs/SLOW-AUDIO-20261117.md).
 - **Advanced vocabulary**: words that appear in no official list still need review, and four grammar points (sentence groups) cannot be shown by single sentences. See the [grammar coverage audit](docs/advanced-grammar-coverage.md) and [advanced progress](docs/ADVANCED-2021.md).
 
 ## What a record looks like
@@ -90,7 +90,8 @@ One record from `dist/sentences.json`, abridged:
   "grammar_tags": ["1-09"],
   "audio": { "normal": "audio/hsk1-0002.mp3", "slow": "audio/hsk1-0002_slow.mp3" },
   "audio_meta": { "engine": "cosyvoice2-0.5B", "voice": "zh-female-studio",
-                  "license": "Apache-2.0", "sample_rate": 24000 }
+                  "license": "Apache-2.0", "sample_rate": 24000,
+                  "slow_method": "ffmpeg-atempo", "slow_speed": 0.8, "synthesis_speed": 1.0 }
 }
 ```
 
