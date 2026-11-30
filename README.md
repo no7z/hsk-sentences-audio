@@ -63,7 +63,7 @@ Grading follows the official *Chinese Proficiency Grading Standards for Internat
 
 ### Known limits
 
-- **Glosses at levels 1–6** take the first dictionary entry for a word, so some do not fit the sentence (for example 坐 as a surname) and some are empty. The 7–9 band matches glosses to the reading, but not always to the sense.
+- **Glosses** are mostly dictionary glosses, not translations in context. At levels 1–6 they were read through word by word and the ambiguous words checked in their sentences; a gloss may still list more senses than the sentence uses. The 7–9 band matches glosses to the reading, but not always to the sense.
 - **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. At levels 1–6 the two speeds were synthesized separately, so the slow take is not always much slower, and in 357 sentences it is shorter than the normal one.
 - **Advanced vocabulary**: words that appear in no official list still need review, and four grammar points (sentence groups) cannot be shown by single sentences. See the [grammar coverage audit](docs/advanced-grammar-coverage.md) and [advanced progress](docs/ADVANCED-2021.md).
 
