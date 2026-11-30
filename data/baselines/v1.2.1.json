@@ -6,7 +6,7 @@
   "legacy_records_sha256": "10537cecf928bc3b96bc3310d56d5fd2db9ece95ad849e0e101e776856566717"
  },
  "records": 4354,
- "legacy_records_sha256": "cacf883ce748188cc8f228fb922471d58fcbf372d770e0eb1eac81059592298b",
+ "legacy_records_sha256": "28f99949260220a5fa46893fb4777caf79fe18e11d27a5831c147a65a717681b",
  "audio_files": 8708,
  "audio_tree_sha256": "75ca4d7bab889bbf3a60db00788ecf53bfce3079b75744f41cc0060731cb7984",
  "audio_hash_method": "SHA256 of UTF-8 sorted relative POSIX path + NUL + file SHA256 + LF for each audio file",
@@ -12258,6 +12258,273 @@
     "scope": [
      "4,352 of the 4,354 legacy records",
      "hsk4-0420 and hsk5-0178 excluded: already PCM + atempo=0.8 since 2026-11-23"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "fields": [
+    "translation.en"
+   ],
+   "reason": "82 legacy sentences at levels 4-6 had been released with a stand-in instead of an English translation (80 'placeholder', 'placeholder-pN' or 'placeholder-qN', and 2 'PH'). Each now has a real translation. Chinese text, pinyin, tokens, glosses and audio unchanged.",
+   "records": {
+    "hsk4-0519": [
+     "placeholder-p1 -> The tree is swaying in the wind."
+    ],
+    "hsk4-0525": [
+     "placeholder-p2 -> The government has issued a notice."
+    ],
+    "hsk4-0531": [
+     "placeholder-p3 -> There is no one in the room."
+    ],
+    "hsk4-0552": [
+     "placeholder-p4 -> The soil in the field is very loose."
+    ],
+    "hsk4-0554": [
+     "placeholder-p5 -> This word is made up of two characters."
+    ],
+    "hsk4-0597": [
+     "placeholder-p6 -> However, he has kept at it all along."
+    ],
+    "hsk4-0652": [
+     "placeholder-p7 -> This tree is very thick."
+    ],
+    "hsk4-0656": [
+     "placeholder-p8 -> This is a purely natural product."
+    ],
+    "hsk4-0724": [
+     "placeholder-p9 -> Don't change your mind lightly."
+    ],
+    "hsk4-0735": [
+     "placeholder-p10 -> This piece of plastic is transparent."
+    ],
+    "hsk4-0757": [
+     "placeholder-p11 -> The sea and the land are both beautiful."
+    ],
+    "hsk4-0760": [
+     "placeholder-p12 -> Vehicle access is restricted here."
+    ],
+    "hsk4-0761": [
+     "placeholder-p13 -> There is a wall between the two rooms."
+    ],
+    "hsk4-0766": [
+     "placeholder-p14 -> This isn't gold; it's jade."
+    ],
+    "hsk4-0781": [
+     "placeholder-q1 -> People everywhere are talking about this."
+    ],
+    "hsk5-0244": [
+     "placeholder -> People are the main participants in the activity."
+    ],
+    "hsk5-0247": [
+     "placeholder -> Science and technology play the leading role."
+    ],
+    "hsk5-0249": [
+     "placeholder -> There is a box under the table."
+    ],
+    "hsk5-0250": [
+     "placeholder -> There are many talented people among the masses."
+    ],
+    "hsk5-0280": [
+     "placeholder -> He passed the book to his classmate."
+    ],
+    "hsk5-0303": [
+     "placeholder -> The system needs to be sound."
+    ],
+    "hsk5-0345": [
+     "placeholder -> Success is constrained by many conditions."
+    ],
+    "hsk5-0378": [
+     "placeholder -> This is a primeval forest."
+    ],
+    "hsk5-0381": [
+     "placeholder -> He eats meat with a fork."
+    ],
+    "hsk5-0383": [
+     "placeholder -> The satellite has been launched."
+    ],
+    "hsk5-0407": [
+     "placeholder -> This product is first-rate."
+    ],
+    "hsk5-0425": [
+     "placeholder -> He paid money into the fund."
+    ],
+    "hsk5-0449": [
+     "placeholder -> The flood caused heavy losses."
+    ],
+    "hsk5-0451": [
+     "placeholder -> This piece of cloth measures only one cun (about 3.3 cm)."
+    ],
+    "hsk5-0480": [
+     "placeholder -> This problem is very widespread."
+    ],
+    "hsk5-0482": [
+     "placeholder -> This warehouse is very big."
+    ],
+    "hsk5-0529": [
+     "placeholder -> This was a heavy blow to him."
+    ],
+    "hsk5-0599": [
+     "placeholder -> He controlled himself very well."
+    ],
+    "hsk5-0600": [
+     "placeholder -> The government is implementing new measures."
+    ],
+    "hsk5-0615": [
+     "placeholder -> Two pieces of wood rub against each other."
+    ],
+    "hsk5-0686": [
+     "placeholder -> Exercise can relieve stress."
+    ],
+    "hsk5-0713": [
+     "placeholder -> He was simply wild with joy."
+    ],
+    "hsk5-0723": [
+     "placeholder -> New ideas keep emerging."
+    ],
+    "hsk5-0759": [
+     "placeholder -> Please stand the sign at the entrance."
+    ],
+    "hsk5-0804": [
+     "placeholder -> Life is hard, but he is strong."
+    ],
+    "hsk5-0814": [
+     "placeholder -> Everyone regards him as a role model."
+    ],
+    "hsk5-0843": [
+     "placeholder -> Water turns into gas."
+    ],
+    "hsk5-0928": [
+     "placeholder -> This handicraft is beautiful."
+    ],
+    "hsk5-0949": [
+     "placeholder -> There is water in the washbasin."
+    ],
+    "hsk5-0950": [
+     "placeholder -> Don't despair when you run into difficulties."
+    ],
+    "hsk6-0109": [
+     "placeholder -> There isn't much money in his account."
+    ],
+    "hsk6-0133": [
+     "placeholder -> Solar energy is very clean."
+    ],
+    "hsk6-0149": [
+     "placeholder -> This mountain peak is very high."
+    ],
+    "hsk6-0150": [
+     "placeholder -> There are many fish at the bottom of the sea."
+    ],
+    "hsk6-0152": [
+     "placeholder -> The port is bustling."
+    ],
+    "hsk6-0156": [
+     "placeholder -> After the rainstorm, the sky cleared."
+    ],
+    "hsk6-0157": [
+     "placeholder -> Wear extra clothes in cold weather."
+    ],
+    "hsk6-0167": [
+     "placeholder -> The waves are beating against the shore."
+    ],
+    "hsk6-0172": [
+     "placeholder -> The parliament passed a new law."
+    ],
+    "hsk6-0189": [
+     "placeholder -> He has a lot of responsibility."
+    ],
+    "hsk6-0207": [
+     "placeholder -> A group of people came up the mountain."
+    ],
+    "hsk6-0249": [
+     "placeholder -> The wedding ceremony was very formal."
+    ],
+    "hsk6-0263": [
+     "placeholder -> He goes to the temple to worship Buddha."
+    ],
+    "hsk6-0286": [
+     "placeholder -> This is a glorious day."
+    ],
+    "hsk6-0297": [
+     "placeholder -> Forests can regenerate."
+    ],
+    "hsk6-0347": [
+     "placeholder -> He makes everyone feel oppressed."
+    ],
+    "hsk6-0348": [
+     "placeholder -> The toilet is next to the corridor."
+    ],
+    "hsk6-0374": [
+     "placeholder -> The lamp hangs above."
+    ],
+    "hsk6-0377": [
+     "placeholder -> The people on both sides of the Strait are compatriots."
+    ],
+    "hsk6-0408": [
+     "placeholder -> He stuffed the suitcase into the cabinet."
+    ],
+    "hsk6-0409": [
+     "placeholder -> He stood before his grandfather's grave."
+    ],
+    "hsk6-0458": [
+     "placeholder -> It is very quiet in the temple."
+    ],
+    "hsk6-0534": [
+     "placeholder -> He tied the bag tightly."
+    ],
+    "hsk6-0550": [
+     "placeholder -> He arrived at the station."
+    ],
+    "hsk6-0564": [
+     "placeholder -> He got a beating."
+    ],
+    "hsk6-0591": [
+     "placeholder -> He rescued an injured animal."
+    ],
+    "hsk6-0599": [
+     "placeholder -> He belongs to this ethnic group."
+    ],
+    "hsk6-0668": [
+     "placeholder -> Many foreigners love Chinese culture."
+    ],
+    "hsk6-0738": [
+     "placeholder -> The police caught the robber."
+    ],
+    "hsk6-0790": [
+     "placeholder -> It is well regarded throughout the academic community."
+    ],
+    "hsk6-0806": [
+     "placeholder -> Everyone sees him as a role model."
+    ],
+    "hsk6-0913": [
+     "placeholder -> He took part in the competition."
+    ],
+    "hsk6-0933": [
+     "placeholder -> He stood at the edge of the woods."
+    ],
+    "hsk6-0952": [
+     "placeholder -> They keep in touch through telecommunications."
+    ],
+    "hsk6-0965": [
+     "placeholder -> Add sauce to the dish."
+    ],
+    "hsk6-1029": [
+     "PH -> He far surpassed everyone else."
+    ],
+    "hsk6-1039": [
+     "PH -> There are a lot of foreign things here."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "fields": [
+    "translation.en"
+   ],
+   "reason": "The English translation of hsk3-0550 contained an untranslated Chinese character (近). Chinese text, pinyin, tokens, glosses and audio unchanged.",
+   "records": {
+    "hsk3-0550": [
+     "The exam is近; prepare well. -> The exam is approaching; prepare well."
     ]
    }
   }
