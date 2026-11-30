@@ -6,7 +6,7 @@
   "legacy_records_sha256": "10537cecf928bc3b96bc3310d56d5fd2db9ece95ad849e0e101e776856566717"
  },
  "records": 4354,
- "legacy_records_sha256": "2f73bac303426c4a3628b3bf3cce7afa39cf077d651f13886dfc5ca0712c1690",
+ "legacy_records_sha256": "2d64766c2a0c84a6dffbe5e7cfd1dc6f1860586f57223330e4d300cac3a5c067",
  "audio_files": 8708,
  "audio_tree_sha256": "75ca4d7bab889bbf3a60db00788ecf53bfce3079b75744f41cc0060731cb7984",
  "audio_hash_method": "SHA256 of UTF-8 sorted relative POSIX path + NUL + file SHA256 + LF for each audio file",
@@ -12513,6 +12513,18 @@
     ],
     "hsk6-1039": [
      "PH -> There are a lot of foreign things here."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "fields": [
+    "translation.en"
+   ],
+   "reason": "The English translation of hsk3-0550 contained an untranslated Chinese character (近). Chinese text, pinyin, tokens, glosses and audio unchanged.",
+   "records": {
+    "hsk3-0550": [
+     "The exam is近; prepare well. -> The exam is approaching; prepare well."
     ]
    }
   }

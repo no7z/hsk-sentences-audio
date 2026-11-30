@@ -586,7 +586,7 @@ sentences:
   - { chinese: "教练指导我们训练。", en: "The coach guides our training.", grammar: [], topic: "sports_leisure" }
   - { chinese: "据说他要回国了。", en: "It's said he is returning home.", grammar: [], topic: "identity" }
   - { chinese: "我们队排名第一。", en: "Our team ranks first.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "考试接近了，要认真准备。", en: "The exam is近; prepare well.", grammar: [], topic: "school_work" }
+  - { chinese: "考试接近了，要认真准备。", en: "The exam is approaching; prepare well.", grammar: [], topic: "school_work" }
   - { chinese: "科技推动社会发展。", en: "Technology drives social progress.", grammar: [], topic: "objects_misc" }
   - { chinese: "我们要推广普通话。", en: "We should promote Mandarin.", grammar: [], topic: "school_work" }
   - { chinese: "工作在不断推进。", en: "The work keeps advancing.", grammar: [], topic: "school_work" }

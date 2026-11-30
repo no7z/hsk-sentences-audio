@@ -6,6 +6,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 # Drafting stand-ins that once shipped as translations: "placeholder", "placeholder-p3", "PH".
 STAND_IN = re.compile(r"^\W*(ph|todo|tbd|tba|fixme|xxx)\W*$|^\W*placeholder([-_ ]?\w*\d+)?\W*$", re.IGNORECASE)
+HANZI = re.compile(r"[\u3400-\u9fff]")
+# 门上贴着“福”: the sentence is about the character itself.
+HANZI_ALLOWED = {"hsk3-0620"}
 YAML_EN = re.compile(r'^\s*- \{ chinese: .*?\ben: "((?:[^"\\]|\\.)*)"', re.MULTILINE)
 
 
@@ -20,6 +23,12 @@ class TranslationTest(unittest.TestCase):
         records = json.loads((ROOT / "dist/sentences.json").read_text(encoding="utf-8"))
         problems = [(r["id"], r["translation"]["en"]) for r in records
                     if not r["translation"]["en"].strip() or STAND_IN.match(r["translation"]["en"])]
+        self.assertEqual(problems, [])
+
+    def test_published_translations_have_no_untranslated_hanzi(self):
+        records = json.loads((ROOT / "dist/sentences.json").read_text(encoding="utf-8"))
+        problems = [(r["id"], r["translation"]["en"]) for r in records
+                    if r["id"] not in HANZI_ALLOWED and HANZI.search(r["translation"]["en"])]
         self.assertEqual(problems, [])
 
     def test_levels_1_to_6_sources_are_real(self):
