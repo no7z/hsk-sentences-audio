@@ -13,7 +13,7 @@ sentences:
   - { chinese: "大夫让我多休息。", en: "The doctor told me to rest more.", grammar: [], token_pinyin: { 大夫: "dài fu" } }
   - { chinese: "服务员给我们拿来了菜单。", en: "The waiter brought us the menu.", grammar: [] }
   - { chinese: "志愿者们帮助老百姓解决困难。", en: "Volunteers help ordinary people solve difficulties.", grammar: [] }
-  - { chinese: "他是这家工厂的老板。", en: "He is the boss of this factory.", grammar: [] }
+  - { chinese: "他是这家工厂的老板。", en: "He is the boss of this factory.", grammar: [], gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "员工们对工资很满意。", en: "The employees are satisfied with their pay.", grammar: [] }
   - { chinese: "我爷爷去年退休了。", en: "My grandpa retired last year.", grammar: [] }
   - { chinese: "她是个人才，能力很强。", en: "She is a talent with strong abilities.", grammar: [] }
@@ -47,26 +47,26 @@ sentences:
   - { chinese: "全家人一起整理了屋子。", en: "The whole family tidied the house together.", grammar: [] }
   - { chinese: "搬家的时候，家具都要搬走。", en: "When moving, all furniture must be moved.", grammar: [] }
   - { chinese: "我们的生活越来越幸福。", en: "Our life is happier and happier.", grammar: [] }
-  - { chinese: "家庭给了我温暖和力量。", en: "Family gives me warmth and strength.", grammar: [], token_pinyin: { 和: "hé" } }
+  - { chinese: "家庭给了我温暖和力量。", en: "Family gives me warmth and strength.", grammar: [], token_pinyin: { 和: "hé" }, gloss: { 给: "to give" } }
 
   # —— 数字、年龄、量 ——
   - { chinese: "我买了两张电影票。", en: "I bought two movie tickets.", grammar: [] }
   - { chinese: "她有一双漂亮的鞋。", en: "She has a pair of pretty shoes.", grammar: [] }
   - { chinese: "这种水果很甜。", en: "This kind of fruit is sweet.", grammar: [] }
-  - { chinese: "每个人有两千块钱左右。", en: "Each person has about two thousand yuan.", grammar: [] }
+  - { chinese: "每个人有两千块钱左右。", en: "Each person has about two thousand yuan.", grammar: [], gloss: { 块: "yuan (unit of money)" } }
   - { chinese: "我们班共有四十名学生。", en: "Our class has forty students in total.", grammar: [] }
   - { chinese: "这类问题很普遍。", en: "This type of problem is common.", grammar: [] }
   - { chinese: "一群孩子在桥上玩儿。", en: "A group of kids are playing on the bridge.", grammar: [] }
   - { chinese: "他送了我一束花。", en: "He gave me a bouquet of flowers.", grammar: [] }
-  - { chinese: "一台电脑一万块左右。", en: "A computer costs around ten thousand yuan.", grammar: [] }
-  - { chinese: "请给我一支笔和一张纸。", en: "Please give me a pen and a sheet of paper.", grammar: [] }
+  - { chinese: "一台电脑一万块左右。", en: "A computer costs around ten thousand yuan.", grammar: [], gloss: { 块: "yuan (unit of money)" } }
+  - { chinese: "请给我一支笔和一张纸。", en: "Please give me a pen and a sheet of paper.", grammar: [], gloss: { 给: "to give" } }
   - { chinese: "大概有一千万人观看了直播。", en: "About ten million people watched the livestream.", grammar: [] }
   - { chinese: "门票大约一百美元。", en: "The ticket is about 100 US dollars.", grammar: [] }
   - { chinese: "这部电影的票价不高。", en: "The ticket price of this movie is not high.", grammar: [] }
   - { chinese: "我们吃了一顿美食。", en: "We had a delicious meal.", grammar: [] }
-  - { chinese: "他跑了几步就停了。", en: "He ran a few steps and stopped.", grammar: [] }
+  - { chinese: "他跑了几步就停了。", en: "He ran a few steps and stopped.", grammar: [], gloss: { 几: "a few; several" } }
   - { chinese: "这期杂志很精彩。", en: "This issue of the magazine is wonderful.", grammar: [] }
-  - { chinese: "一架飞机从天空飞过。", en: "A plane flew across the sky.", grammar: [] }
+  - { chinese: "一架飞机从天空飞过。", en: "A plane flew across the sky.", grammar: [], gloss: { 过: "past; across; over" } }
   - { chinese: "整个上午他都在写作。", en: "He spent the whole morning writing.", grammar: [] }
   - { chinese: "商品的数量和价格都合理。", en: "The quantity and prices of the goods are reasonable.", grammar: [] }
   - { chinese: "这个房间的面积不大。", en: "The area of this room is not large.", grammar: [] }
@@ -79,7 +79,7 @@ sentences:
   - { chinese: "从年初到年底，他一直很忙。", en: "From the start to the end of the year, he was busy.", grammar: [] }
   - { chinese: "国庆的时候，广场上人特别多。", en: "During National Day, the square is especially crowded.", grammar: [] }
   - { chinese: "古代和现代的文化很不同。", en: "Ancient and modern cultures are very different.", grammar: [] }
-  - { chinese: "后年我打算去留学。", en: "I plan to study abroad the year after next.", grammar: [] }
+  - { chinese: "后年我打算去留学。", en: "I plan to study abroad the year after next.", grammar: [], gloss: { 后: "(in 后年) after next" } }
   - { chinese: "近期天气变化很大。", en: "The weather has changed a lot recently.", grammar: [] }
   - { chinese: "当初我不理解他，现在明白了。", en: "At first I didn't understand him; now I do.", grammar: [] }
   - { chinese: "自从搬家以后，我很少见到他。", en: "Since moving, I rarely see him.", grammar: [] }
@@ -92,13 +92,13 @@ sentences:
   - { chinese: "他整天整整忙了十二个小时。", en: "He was busy a full twelve hours all day.", grammar: [] }
 
   # —— 学校与工作 ——
-  - { chinese: "我上初中一年级，功课不少。", en: "I'm in the first year of junior high with plenty of homework.", grammar: [], token_pinyin: { 一: "yī" } }
+  - { chinese: "我上初中一年级，功课不少。", en: "I'm in the first year of junior high with plenty of homework.", grammar: [], token_pinyin: { 一: "yī" }, gloss: { 上: "to attend (school, class etc)" } }
   - { chinese: "这个课程的教材有点儿难。", en: "The textbook for this course is a bit hard.", grammar: [] }
   - { chinese: "试题和题目都不难。", en: "The exam questions are not difficult.", grammar: [] }
   - { chinese: "我的听力进步了。", en: "My listening has improved.", grammar: [] }
   - { chinese: "老师提问，我们回答。", en: "The teacher asks, we answer.", grammar: [] }
   - { chinese: "请大家先预习第五课。", en: "Please preview lesson five first.", grammar: [] }
-  - { chinese: "学费一年两万块。", en: "Tuition is twenty thousand yuan a year.", grammar: [] }
+  - { chinese: "学费一年两万块。", en: "Tuition is twenty thousand yuan a year.", grammar: [], gloss: { 块: "yuan (unit of money)" } }
   - { chinese: "他的专业是文学。", en: "His major is literature.", grammar: [] }
   - { chinese: "明天有一个重要的会议。", en: "There is an important meeting tomorrow.", grammar: [] }
   - { chinese: "请把报告交给主任。", en: "Please hand the report to the director.", grammar: ["把字句"] }
@@ -120,7 +120,7 @@ sentences:
   - { chinese: "就业是重要的社会话题。", en: "Employment is an important social topic.", grammar: [] }
   - { chinese: "他去国外留学，学习先进技术。", en: "He studies abroad to learn advanced technology.", grammar: [] }
   - { chinese: "实验室里正在做实验。", en: "An experiment is underway in the lab.", grammar: [] }
-  - { chinese: "我们要打好基础。", en: "We must build a good foundation.", grammar: [] }
+  - { chinese: "我们要打好基础。", en: "We must build a good foundation.", grammar: [], gloss: { 打: "to lay (a foundation)" } }
   - { chinese: "理论要结合实际。", en: "Theory should be combined with practice.", grammar: [] }
   - { chinese: "他的知识很丰富。", en: "His knowledge is rich.", grammar: [] }
   - { chinese: "工人们在工厂里生产商品。", en: "Workers produce goods in the factory.", grammar: [] }
@@ -150,10 +150,10 @@ sentences:
   - { chinese: "长城是伟大的建设成果。", en: "The Great Wall is a great construction achievement.", grammar: [] }
 
   # —— 出行与交通 ——
-  - { chinese: "我们坐火车经过了高速公路和铁路大桥。", en: "Our train passed the expressway and a railway bridge.", grammar: [] }
+  - { chinese: "我们坐火车经过了高速公路和铁路大桥。", en: "Our train passed the expressway and a railway bridge.", grammar: [], gloss: { 坐: "to travel by; to take (a vehicle)" } }
   - { chinese: "请把行李放在上面。", en: "Please put the luggage on top.", grammar: ["把字句"] }
   - { chinese: "过海关要打开行李。", en: "You must open your luggage at customs.", grammar: [] }
-  - { chinese: "我们住在一家小旅馆。", en: "We stayed at a small hotel.", grammar: [] }
+  - { chinese: "我们住在一家小旅馆。", en: "We stayed at a small hotel.", grammar: [], gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "旅行社安排了路线。", en: "The travel agency arranged the route.", grammar: [] }
   - { chinese: "我们按照路线前往首都。", en: "We headed to the capital following the route.", grammar: [] }
   - { chinese: "飞机很快就到达了。", en: "The plane arrived soon.", grammar: [] }
@@ -195,7 +195,7 @@ sentences:
   - { chinese: "今天很暖和，阳光很好。", en: "It's warm today with nice sunshine.", grammar: [] }
   - { chinese: "天空中一片光明。", en: "The sky is bright.", grammar: [] }
   - { chinese: "这里的气候比较暖和。", en: "The climate here is relatively warm.", grammar: [] }
-  - { chinese: "突然下起了大雨。", en: "It suddenly started pouring.", grammar: [] }
+  - { chinese: "突然下起了大雨。", en: "It suddenly started pouring.", grammar: [], gloss: { 下: "(of rain, snow etc) to fall" } }
   - { chinese: "天气预报说明天晴。", en: "The forecast says tomorrow will be sunny.", grammar: [] }
   - { chinese: "外面很静，一点儿声音都没有。", en: "It's quiet outside, not a sound.", grammar: [] }
 
@@ -249,7 +249,7 @@ sentences:
   - { chinese: "这个故事很动人。", en: "This story is touching.", grammar: [] }
   - { chinese: "他的话让人感受到温暖。", en: "His words make people feel warmth.", grammar: [] }
   - { chinese: "我支持他的决定。", en: "I support his decision.", grammar: [] }
-  - { chinese: "他下了很大的决心。", en: "He made a firm resolution.", grammar: [] }
+  - { chinese: "他下了很大的决心。", en: "He made a firm resolution.", grammar: [], gloss: { 下: "to make (a decision)" } }
   - { chinese: "我们要坚持自己的理想。", en: "We must stick to our ideals.", grammar: [] }
   - { chinese: "他是一个坚强的人。", en: "He is a strong person.", grammar: [] }
   - { chinese: "面对困难，不要害怕。", en: "Facing difficulties, don't be afraid.", grammar: [] }
@@ -285,8 +285,8 @@ sentences:
   - { chinese: "这张桌子是木头做的。", en: "This table is made of wood.", grammar: [] }
   - { chinese: "铁比木头重。", en: "Iron is heavier than wood.", grammar: [] }
   - { chinese: "种子在土里生长。", en: "Seeds grow in the soil.", grammar: [] }
-  - { chinese: "阳光下，天空特别蓝。", en: "Under the sunshine, the sky is especially blue.", grammar: [] }
-  - { chinese: "自然给了人类一切。", en: "Nature gave humanity everything.", grammar: [] }
+  - { chinese: "阳光下，天空特别蓝。", en: "Under the sunshine, the sky is especially blue.", grammar: [], gloss: { 下: "under; below" } }
+  - { chinese: "自然给了人类一切。", en: "Nature gave humanity everything.", grammar: [], gloss: { 给: "to give" } }
   - { chinese: "保护环境是每个人的责任。", en: "Protecting the environment is everyone's duty.", grammar: [] }
   - { chinese: "环保对地球很重要。", en: "Environmental protection matters to Earth.", grammar: [] }
   - { chinese: "火很危险，一定要小心。", en: "Fire is dangerous; be careful.", grammar: [] }
@@ -297,7 +297,7 @@ sentences:
   - { chinese: "书架上放着各种书。", en: "All kinds of books sit on the shelf.", grammar: [] }
   - { chinese: "机器和设备都是新的。", en: "The machines and equipment are all new.", grammar: [] }
   - { chinese: "这个工具很有用。", en: "This tool is useful.", grammar: [] }
-  - { chinese: "刀很快，用的时候要小心。", en: "The knife is sharp; use it carefully.", grammar: [] }
+  - { chinese: "刀很快，用的时候要小心。", en: "The knife is sharp; use it carefully.", grammar: [], gloss: { 快: "sharp" } }
   - { chinese: "钟停了，现在几点了？", en: "The clock stopped; what time is it?", grammar: [] }
   - { chinese: "我收到了一个重要邮件。", en: "I received an important email.", grammar: [], token_pinyin: { 了: "le" } }
   - { chinese: "桌子上有一块布。", en: "There is a piece of cloth on the table.", grammar: [] }
@@ -326,7 +326,7 @@ sentences:
   - { chinese: "我不得不同意。", en: "I had no choice but to agree.", grammar: [] }
   - { chinese: "我从来没见过他。", en: "I have never seen him.", grammar: [], token_pinyin: { 过: "guo" } }
   - { chinese: "当然可以！", en: "Of course you can!", grammar: [] }
-  - { chinese: "到底发生了什么？", en: "What on earth happened?", grammar: [] }
+  - { chinese: "到底发生了什么？", en: "What on earth happened?", grammar: [], gloss: { 到底: "(in questions) on earth; exactly" } }
   - { chinese: "反正我不去。", en: "Anyway, I'm not going.", grammar: [] }
   - { chinese: "赶紧走吧，时间不多了。", en: "Hurry, there isn't much time.", grammar: [] }
   - { chinese: "赶快上车！", en: "Get on the bus quickly!", grammar: [] }
@@ -381,7 +381,7 @@ sentences:
   - { chinese: "只有努力，才能成功。", en: "Only through effort can one succeed.", grammar: [] }
   - { chinese: "一方面要工作，另一方面要休息。", en: "On one hand work, on the other rest.", grammar: [] }
   - { chinese: "连孩子都懂这个道理。", en: "Even children understand this.", grammar: [] }
-  - { chinese: "他所说的都是事实。", en: "What he said is all fact.", grammar: [] }
+  - { chinese: "他所说的都是事实。", en: "What he said is all fact.", grammar: [], gloss: { 所: "that which; what" } }
   - { chinese: "天气好极了！", en: "The weather is fantastic!", grammar: [] }
   - { chinese: "哈哈，太有意思了！", en: "Haha, so interesting!", grammar: [] }
   - { chinese: "能不能快一点儿？", en: "Can you be a bit quicker?", grammar: [] }
@@ -390,7 +390,7 @@ sentences:
   - { chinese: "气温在慢慢上升。", en: "The temperature is slowly rising.", grammar: [], topic: "weather_state" }
   - { chinese: "你先上去，我马上上来。", en: "You go up first; I'll come up right away.", grammar: [], topic: "daily_actions" }
   - { chinese: "他走下去了，一会儿再下来。", en: "He went down and will come down again shortly.", grammar: [], topic: "daily_actions" }
-  - { chinese: "中华民族有几千年的文明。", en: "The Chinese nation has millennia of civilization.", grammar: [], topic: "objects_misc" }
+  - { chinese: "中华民族有几千年的文明。", en: "The Chinese nation has millennia of civilization.", grammar: [], topic: "objects_misc", gloss: { 几: "a few; several" } }
   - { chinese: "这是个好主意。", en: "That's a good idea.", grammar: [], topic: "feelings" }
   - { chinese: "他主持了今天的会议。", en: "He chaired today's meeting.", grammar: [], topic: "school_work" }
   - { chinese: "学校举办了一场演出。", en: "The school held a performance.", grammar: [], topic: "sports_leisure", token_pinyin: { 场: "chǎng" } }
@@ -435,7 +435,7 @@ sentences:
   - { chinese: "他会修各种机器。", en: "He can fix all kinds of machines.", grammar: [], topic: "objects_misc" }
   - { chinese: "请修改这篇文章。", en: "Please revise this article.", grammar: [], topic: "school_work" }
   - { chinese: "这本书很值得读。", en: "This book is well worth reading.", grammar: [], topic: "objects_misc" }
-  - { chinese: "这块手表值一万块钱。", en: "This watch is worth ten thousand yuan.", grammar: [], topic: "shopping" }
+  - { chinese: "这块手表值一万块钱。", en: "This watch is worth ten thousand yuan.", grammar: [], topic: "shopping", gloss: { "块#2": "yuan (unit of money)" } }
   - { chinese: "周末我们去朋友家做客。", en: "This weekend we visit a friend's home.", grammar: [], topic: "daily_actions" }
   - { chinese: "雨停止了。", en: "The rain stopped.", grammar: [], topic: "weather_state" }
   - { chinese: "屋子里没有一点儿光。", en: "There is no light in the room.", grammar: [], topic: "objects_misc" }
@@ -455,15 +455,15 @@ sentences:
   - { chinese: "任务已经分配好了。", en: "The tasks have been assigned.", grammar: [], topic: "school_work" }
   - { chinese: "作家正在创作新小说。", en: "The writer is creating a new novel.", grammar: [], topic: "objects_misc" }
   - { chinese: "用双手创造美好生活。", en: "Create a good life with your own hands.", grammar: [], topic: "feelings" }
-  - { chinese: "月初我要去报到。", en: "I report in at the start of the month.", grammar: [], topic: "time" }
-  - { chinese: "他上初一，妹妹上小学。", en: "He's in 7th grade; his sister is in primary school.", grammar: [], topic: "school_work" }
+  - { chinese: "月初我要去报到。", en: "I report in at the start of the month.", grammar: [], topic: "time", gloss: { 报: "to report (for duty)" } }
+  - { chinese: "他上初一，妹妹上小学。", en: "He's in 7th grade; his sister is in primary school.", grammar: [], topic: "school_work", gloss: { 上: "to attend (school, class etc)" } }
   - { chinese: "我们有了初步的计划。", en: "We have a preliminary plan.", grammar: [], topic: "school_work" }
   - { chinese: "我在初级班学汉语。", en: "I study Chinese in the beginner class.", grammar: [], topic: "school_work" }
   - { chinese: "要好好利用时间。", en: "Make good use of time.", grammar: [], topic: "time" }
   - { chinese: "电视台制作了一个新节目。", en: "The TV station produced a new show.", grammar: [], topic: "sports_leisure" }
   - { chinese: "我们制定了新计划。", en: "We drew up a new plan.", grammar: [], topic: "school_work" }
   - { chinese: "公司的制度很规范。", en: "The company's rules are standardized.", grammar: [], topic: "school_work" }
-  - { chinese: "这家厂制造机器。", en: "This factory manufactures machines.", grammar: [], topic: "objects_misc" }
+  - { chinese: "这家厂制造机器。", en: "This factory manufactures machines.", grammar: [], topic: "objects_misc", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "前后用了三天时间。", en: "It took three days altogether.", grammar: [], topic: "time" }
   - { chinese: "队伍继续向前进。", en: "The team keeps advancing.", grammar: [], topic: "daily_actions", token_pinyin: { 队伍: "duì wu" } }
   - { chinese: "他用力推开了门。", en: "He pushed the door open hard.", grammar: [], topic: "daily_actions" }
@@ -477,7 +477,7 @@ sentences:
   - { chinese: "天暖和了，雪化了。", en: "It warmed up and the snow melted.", grammar: [], topic: "weather_state" }
   - { chinese: "这两个词有什么区别？", en: "What's the difference between these two words?", grammar: [], topic: "questions" }
   - { chinese: "太阳升起来了。", en: "The sun rose.", grammar: [], topic: "nature" }
-  - { chinese: "我住三号楼二单元。", en: "I live in Unit 2 of Building 3.", grammar: [], topic: "location" }
+  - { chinese: "我住三号楼二单元。", en: "I live in Unit 2 of Building 3.", grammar: [], topic: "location", gloss: { 号: "number (in a series)" } }
   - { chinese: "小心，别压坏了东西。", en: "Careful—don't crush anything.", grammar: [], topic: "daily_actions" }
   - { chinese: "他及时赶到了现场。", en: "He arrived at the scene in time.", grammar: [], topic: "transport", token_pinyin: { 了: "le" } }
   - { chinese: "双方同意合作。", en: "Both sides agreed to cooperate.", grammar: [], topic: "school_work" }
@@ -487,14 +487,14 @@ sentences:
   - { chinese: "他发动大家参加环保活动。", en: "He mobilized everyone for the eco activity.", grammar: [], topic: "nature" }
   - { chinese: "他发明了一种新工具。", en: "He invented a new tool.", grammar: [], topic: "objects_misc" }
   - { chinese: "他在杂志上发表了文章。", en: "He published an article in the magazine.", grammar: [], topic: "objects_misc" }
-  - { chinese: "会上他第一个发言。", en: "He spoke first at the meeting.", grammar: [], topic: "school_work" }
+  - { chinese: "会上他第一个发言。", en: "He spoke first at the meeting.", grammar: [], topic: "school_work", gloss: { 会: "meeting" } }
   - { chinese: "请把文件发送给我。", en: "Please send me the file.", grammar: ["把字句"], topic: "objects_misc" }
   - { chinese: "小村子变为了大城市。", en: "The small village became a big city.", grammar: [], topic: "location" }
   - { chinese: "这是一座古桥。", en: "This is an ancient bridge.", grammar: [], topic: "location" }
   - { chinese: "他做事很可靠。", en: "He is reliable.", grammar: [], topic: "feelings" }
   - { chinese: "各有各的想法。", en: "Each has their own ideas.", grammar: [], topic: "feelings" }
-  - { chinese: "两家公司决定合作开发。", en: "The two companies decided to co-develop.", grammar: [], topic: "school_work" }
-  - { chinese: "请把书合上。", en: "Please close the book.", grammar: ["把字句"], topic: "school_work" }
+  - { chinese: "两家公司决定合作开发。", en: "The two companies decided to co-develop.", grammar: [], topic: "school_work", gloss: { 家: "classifier for shops, companies etc" } }
+  - { chinese: "请把书合上。", en: "Please close the book.", grammar: ["把字句"], topic: "school_work", gloss: { 上: "(after a verb) closed; shut" } }
   - { chinese: "这是合法的交易。", en: "This is a legal transaction.", grammar: [], topic: "shopping" }
   - { chinese: "不注意安全，后果很重大。", en: "Ignore safety and the consequences are serious.", grammar: [], topic: "transport" }
   - { chinese: "听众们非常热情。", en: "The listeners are enthusiastic.", grammar: [], topic: "sports_leisure" }
@@ -523,7 +523,7 @@ sentences:
   - { chinese: "我们要客观地判断。", en: "We must judge objectively.", grammar: [], topic: "feelings", token_pinyin: { 地: "de" } }
   - { chinese: "志愿者们宣传环保知识。", en: "Volunteers publicize eco knowledge.", grammar: [], topic: "nature" }
   - { chinese: "他宣布比赛开始。", en: "He announced the start of the match.", grammar: [], topic: "sports_leisure" }
-  - { chinese: "会议在三号会议室举行。", en: "The meeting is in Room 3.", grammar: [], topic: "school_work" }
+  - { chinese: "会议在三号会议室举行。", en: "The meeting is in Room 3.", grammar: [], topic: "school_work", gloss: { 号: "number (in a series)" } }
   - { chinese: "病人的家属在外面等待。", en: "The patient's family waits outside.", grammar: [], topic: "health_body" }
   - { chinese: "这个题目很容易。", en: "This question is easy.", grammar: [], topic: "school_work" }
   - { chinese: "他家很富。", en: "His family is wealthy.", grammar: [], topic: "family" }
@@ -536,7 +536,7 @@ sentences:
   - { chinese: "胜利属于我们！", en: "Victory belongs to us!", grammar: [], topic: "sports_leisure" }
   - { chinese: "他带动大家一起跑步。", en: "He got everyone running together.", grammar: [], topic: "sports_leisure" }
   - { chinese: "你干吗去？", en: "What are you off to do?", grammar: [], topic: "questions" }
-  - { chinese: "我并不知道这件事。", en: "I actually didn't know about this.", grammar: [], topic: "feelings" }
+  - { chinese: "我并不知道这件事。", en: "I actually didn't know about this.", grammar: [], topic: "feelings", gloss: { 道: "(in 知道) to know" } }
   - { chinese: "我很幸运，认识了你们。", en: "I'm lucky to have met you all.", grammar: [], topic: "feelings" }
   - { chinese: "广大读者喜欢这本杂志。", en: "The broad readership loves this magazine.", grammar: [], topic: "objects_misc" }
   - { chinese: "我们应当节约用水。", en: "We should save water.", grammar: [], topic: "nature" }
@@ -599,10 +599,10 @@ sentences:
   - { chinese: "把书放到书架上。", en: "Put the books on the shelf.", grammar: ["把字句"], topic: "daily_actions" }
   - { chinese: "医生救了他的生命。", en: "The doctor saved his life.", grammar: [], topic: "health_body" }
   - { chinese: "他整两年没回家了。", en: "He hasn't been home for two full years.", grammar: [], topic: "family" }
-  - { chinese: "整体上看，效果不错。", en: "Overall, the effect is good.", grammar: [], topic: "school_work" }
+  - { chinese: "整体上看，效果不错。", en: "Overall, the effect is good.", grammar: [], topic: "school_work", gloss: { 上: "in terms of; in" } }
   - { chinese: "他的房间总是很整齐。", en: "His room is always tidy.", grammar: [], topic: "daily_actions" }
   - { chinese: "中国文字很美。", en: "Chinese characters are beautiful.", grammar: [], topic: "objects_misc" }
-  - { chinese: "线断了，我来接。", en: "The line broke; I'll fix it.", grammar: [], topic: "objects_misc" }
+  - { chinese: "线断了，我来接。", en: "The line broke; I'll fix it.", grammar: [], topic: "objects_misc", gloss: { 接: "to connect; to join" } }
   - { chinese: "要改变生活方式。", en: "Change your lifestyle.", grammar: [], topic: "health_body" }
   - { chinese: "日常生活中要注意节约。", en: "Be thrifty in daily life.", grammar: [], topic: "daily_actions" }
   - { chinese: "这件衣服太旧了。", en: "This garment is too old.", grammar: [], topic: "shopping" }
@@ -664,7 +664,7 @@ sentences:
   - { chinese: "有空儿来我家做客。", en: "Visit me when you're free.", grammar: [], topic: "greetings" }
   - { chinese: "他的表现很突出。", en: "His performance stands out.", grammar: [], topic: "school_work" }
   - { chinese: "这件事我来管。", en: "I'll handle this.", grammar: [], topic: "daily_actions" }
-  - { chinese: "他管理着一家公司。", en: "He manages a company.", grammar: [], topic: "school_work" }
+  - { chinese: "他管理着一家公司。", en: "He manages a company.", grammar: [], topic: "school_work", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "我白天没空儿，晚上可以。", en: "I'm not free in the day, but evening works.", grammar: [], topic: "school_work" }
   - { chinese: "他在外文系学习。", en: "He studies in the foreign languages department.", grammar: [], topic: "school_work" }
   - { chinese: "时间很紧，快点儿吧。", en: "Time is tight; hurry.", grammar: [], topic: "time" }
@@ -672,7 +672,7 @@ sentences:
   - { chinese: "我们纪念这个重要的日子。", en: "We commemorate this important day.", grammar: [], topic: "time" }
   - { chinese: "这是一个新的组合。", en: "This is a new combination.", grammar: [], topic: "sports_leisure" }
   - { chinese: "他经历了很多事情。", en: "He has been through a lot.", grammar: [], topic: "feelings" }
-  - { chinese: "他经营着一家饭馆。", en: "He runs a restaurant.", grammar: [], topic: "shopping" }
+  - { chinese: "他经营着一家饭馆。", en: "He runs a restaurant.", grammar: [], topic: "shopping", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "会议下午五点结束。", en: "The meeting ends at 5 pm.", grammar: [], topic: "school_work" }
   - { chinese: "公司缺人，也缺少资金。", en: "The company lacks people and funds.", grammar: [], topic: "school_work" }
   - { chinese: "这里的景色真美。", en: "The scenery here is really beautiful.", grammar: [], topic: "nature" }
@@ -680,10 +680,10 @@ sentences:
   - { chinese: "这是一次大的考验。", en: "This is a big test.", grammar: [], topic: "feelings" }
   - { chinese: "医生是一种职业。", en: "Doctor is a profession.", grammar: [], topic: "identity" }
   - { chinese: "职工们正在工作。", en: "The staff are working.", grammar: [], topic: "school_work" }
-  - { chinese: "两家电台联合直播。", en: "Two stations broadcast jointly.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "两家电台联合直播。", en: "Two stations broadcast jointly.", grammar: [], topic: "sports_leisure", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "请和我们联系。", en: "Please contact us.", grammar: [], topic: "greetings" }
   - { chinese: "他最近胖了。", en: "He has gained weight lately.", grammar: [], topic: "health_body" }
-  - { chinese: "我们队三比一胜了对手。", en: "We beat the opponent 3-1.", grammar: [], topic: "sports_leisure", token_pinyin: { 一: "yī" } }
+  - { chinese: "我们队三比一胜了对手。", en: "We beat the opponent 3-1.", grammar: [], topic: "sports_leisure", token_pinyin: { 一: "yī" }, gloss: { 比: "to (in a score)" } }
   - { chinese: "要自主学习，提高自身能力。", en: "Learn independently and improve yourself.", grammar: [], topic: "school_work" }
   - { chinese: "问题的范围很大。", en: "The scope of the problem is large.", grammar: [], topic: "questions" }
   - { chinese: "我们不能落后。", en: "We must not fall behind.", grammar: [], topic: "feelings" }
@@ -692,19 +692,19 @@ sentences:
   - { chinese: "他表明了自己的态度。", en: "He made his attitude clear.", grammar: [], topic: "feelings", token_pinyin: { 了: "le" } }
   - { chinese: "孩子们表演了节目。", en: "The children performed.", grammar: [], topic: "sports_leisure" }
   - { chinese: "他这次表现得很好。", en: "He performed well this time.", grammar: [], topic: "school_work" }
-  - { chinese: "表面上他很静，内心很紧张。", en: "Calm on the surface, nervous inside.", grammar: [], topic: "feelings" }
+  - { chinese: "表面上他很静，内心很紧张。", en: "Calm on the surface, nervous inside.", grammar: [], topic: "feelings", gloss: { 上: "in terms of; in" } }
   - { chinese: "这件衬衣配这条裤子很好看。", en: "This shirt goes well with these pants.", grammar: [], topic: "shopping" }
   - { chinese: "我们观察了这个现象。", en: "We observed this phenomenon.", grammar: [], topic: "school_work" }
   - { chinese: "人们的观念变了。", en: "People's mindsets have changed.", grammar: [], topic: "objects_misc" }
   - { chinese: "他解开了这个难题。", en: "He solved the puzzle.", grammar: [], topic: "school_work" }
   - { chinese: "请计算一下这个月的水费。", en: "Calculate this month's water bill.", grammar: [], topic: "shopping" }
-  - { chinese: "我订了一家旅馆。", en: "I booked a hotel.", grammar: [], topic: "transport" }
+  - { chinese: "我订了一家旅馆。", en: "I booked a hotel.", grammar: [], topic: "transport", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "我一眼就认出了他。", en: "I recognized him at a glance.", grammar: [], topic: "identity" }
   - { chinese: "我认得去车站的路。", en: "I know the way to the station.", grammar: [], topic: "transport" }
   - { chinese: "请把会议内容记录下来。", en: "Please record the meeting content.", grammar: ["把字句"], topic: "school_work" }
   - { chinese: "公司设立了新部门。", en: "The company set up a new department.", grammar: [], topic: "school_work" }
   - { chinese: "他设计了这座房屋。", en: "He designed this house.", grammar: [], topic: "location" }
-  - { chinese: "事实证明他是对的。", en: "Facts proved him right.", grammar: [], topic: "feelings" }
+  - { chinese: "事实证明他是对的。", en: "Facts proved him right.", grammar: [], topic: "feelings", gloss: { 对: "right; correct" } }
   - { chinese: "我们做了一个试验。", en: "We ran a test.", grammar: [], topic: "school_work" }
   - { chinese: "我向老师请教了一个问题。", en: "I consulted the teacher on a question.", grammar: [], topic: "school_work" }
   - { chinese: "他调到了别的部门。", en: "He transferred to another department.", grammar: [], topic: "school_work", token_pinyin: { 了: "le" } }
@@ -714,7 +714,7 @@ sentences:
   - { chinese: "老师找我谈话。", en: "The teacher had a talk with me.", grammar: [], topic: "school_work" }
   - { chinese: "公司的资金不多了。", en: "The company is low on funds.", grammar: [], topic: "shopping" }
   - { chinese: "我要去赶火车。", en: "I have to catch the train.", grammar: [], topic: "transport" }
-  - { chinese: "家旁边有一家超级市场。", en: "There's a supermarket next to my home.", grammar: [], topic: "shopping" }
+  - { chinese: "家旁边有一家超级市场。", en: "There's a supermarket next to my home.", grammar: [], topic: "shopping", gloss: { "家#2": "classifier for shops, companies etc" } }
   - { chinese: "时间足够，别急。", en: "There's enough time; no rush.", grammar: [], topic: "time" }
   - { chinese: "他高兴得跳了起来。", en: "He jumped for joy.", grammar: [], topic: "feelings", token_pinyin: { 得: "de" } }
   - { chinese: "到路口向左转。", en: "Turn left at the intersection.", grammar: [], topic: "transport" }
@@ -727,7 +727,7 @@ sentences:
   - { chinese: "火车运输大量商品。", en: "Trains transport lots of goods.", grammar: [], topic: "transport" }
   - { chinese: "工作有了新的进展。", en: "The work made new progress.", grammar: [], topic: "school_work" }
   - { chinese: "连续三天都在下雨。", en: "It has rained three days straight.", grammar: [], topic: "weather_state" }
-  - { chinese: "他迷上了京剧。", en: "He became fascinated with Peking opera.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "他迷上了京剧。", en: "He became fascinated with Peking opera.", grammar: [], topic: "sports_leisure", gloss: { 上: "(after a verb) starting to; into the state of" } }
   - { chinese: "狗在追猫。", en: "The dog is chasing the cat.", grammar: [], topic: "nature" }
   - { chinese: "我想退这张票。", en: "I want to return this ticket.", grammar: [], topic: "shopping" }
   - { chinese: "他退出了比赛。", en: "He withdrew from the competition.", grammar: [], topic: "sports_leisure" }
@@ -749,7 +749,7 @@ sentences:
   - { chinese: "市场需求越来越大。", en: "Market demand keeps growing.", grammar: [], topic: "shopping" }
   - { chinese: "预计明天到达。", en: "Expected to arrive tomorrow.", grammar: [], topic: "transport" }
   - { chinese: "我去领工资了。", en: "I went to collect my pay.", grammar: [], topic: "shopping" }
-  - { chinese: "我们队领先两分。", en: "Our team leads by two points.", grammar: [], topic: "sports_leisure" }
+  - { chinese: "我们队领先两分。", en: "Our team leads by two points.", grammar: [], topic: "sports_leisure", gloss: { 分: "point; score" } }
   - { chinese: "做生意有风险。", en: "Business carries risk.", grammar: [], topic: "shopping" }
   - { chinese: "飞机在高空飞行。", en: "The plane flies at high altitude.", grammar: [], topic: "transport" }
   - { chinese: "饭做好了，真香！", en: "Dinner is ready—smells great!", grammar: [], topic: "food" }
@@ -757,7 +757,7 @@ sentences:
   - { chinese: "麻烦你帮我一下。", en: "Sorry to trouble you—please help me.", grammar: [], topic: "greetings" }
   - { chinese: "学校需要各种人才。", en: "Schools need all kinds of talent.", grammar: [], topic: "school_work" }
   - { chinese: "开车要保安全。", en: "Drive safely.", grammar: [], topic: "transport" }
-  - { chinese: "车站后面有一家小店。", en: "There is a small shop behind the station.", grammar: [], topic: "location" }
+  - { chinese: "车站后面有一家小店。", en: "There is a small shop behind the station.", grammar: [], topic: "location", gloss: { 家: "classifier for shops, companies etc" } }
   - { chinese: "我们团有二十个人。", en: "Our group has twenty people.", grammar: [], topic: "identity" }
   - { chinese: "真巧，我们又见面了。", en: "What a coincidence—we meet again.", grammar: [], topic: "greetings" }
   - { chinese: "地上有一块木板。", en: "There is a wooden board on the ground.", grammar: [], topic: "objects_misc" }
