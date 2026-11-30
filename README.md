@@ -2,15 +2,47 @@
 
 [中文](README.zh-CN.md) | **English**
 
-> HSK-graded Chinese sentence dataset: sentences + pinyin + English translations + per-word glosses + official grammar-point tags + normal/slow audio. Graded against the official HSK 3.0 standard. Ready-to-use JSON + MP3.
+![A sentence from the dataset with pinyin above each word, an English gloss below, its translation, and waveforms of its normal and slow recordings](docs/cover-en.png)
 
-A ready-made data layer for Chinese-learning apps. Every sentence is a self-contained structured record with dual-speed audio — drop it straight into flashcards, shadowing, listening practice, or SRS apps.
+[![npm](https://img.shields.io/npm/v/hsk-sentences-audio?color=c0392b)](https://www.npmjs.com/package/hsk-sentences-audio) [![PyPI](https://img.shields.io/pypi/v/hsk-sentences-audio?color=c0392b)](https://pypi.org/project/hsk-sentences-audio/) [![Data: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-6b6b6b)](ATTRIBUTION.md) [![Code: MIT](https://img.shields.io/badge/code-MIT-6b6b6b)](LICENSE)
 
-**[Try the live dataset browser](https://no7z.github.io/hsk-sentences-audio/)** · [Developer setup](https://no7z.github.io/hsk-sentences-audio/setup.html) · [npm](https://www.npmjs.com/package/hsk-sentences-audio) · [PyPI](https://pypi.org/project/hsk-sentences-audio/) · [Hugging Face](https://huggingface.co/datasets/no7z/hsk-sentences-audio)
+9,931 Chinese sentences graded against the official HSK 3.0 standard (GF0025-2021), each with pinyin, an English translation, per-word glosses, grammar tags and two synthetic recordings. Plain JSON and MP3, for flashcards, shadowing, listening practice or SRS apps.
 
-[![HSK sentence browser filtered to HSK 2 food examples](docs/browser-preview.png)](https://no7z.github.io/hsk-sentences-audio/)
+**[Browse the sentences](https://no7z.github.io/hsk-sentences-audio/)** · [Developer setup](https://no7z.github.io/hsk-sentences-audio/setup.html) · [npm](https://www.npmjs.com/package/hsk-sentences-audio) · [PyPI](https://pypi.org/project/hsk-sentences-audio/) · [Hugging Face](https://huggingface.co/datasets/no7z/hsk-sentences-audio)
 
-## Current scale
+## Quick start
+
+```bash
+npm install hsk-sentences-audio   # JavaScript / TypeScript
+pip install hsk-sentences-audio   # Python
+```
+
+```js
+import { loadSentences, filterSentences, audioUrl } from "hsk-sentences-audio";
+
+const all = await loadSentences();
+const cards = filterSentences(all, { level: 2, topic: "food", limit: 20 });
+console.log(cards[0].chinese, audioUrl(cards[0], { speed: "slow" }));
+```
+
+```python
+from hsk_sentences_audio import audio_url, iter_sentences
+
+card = next(iter_sentences(level=2, topic="food"))
+print(card["chinese"], audio_url(card, speed="slow"))
+```
+
+The loaders have no dependencies. They bundle the 20 MB JSON; audio (about 610 MB) is fetched by URL when you need it, from GitHub by default or from your own host.
+
+## Browse it
+
+[![The sentence browser, filtered to HSK 2 sentences about nature](docs/browser-preview-en.png)](https://no7z.github.io/hsk-sentences-audio/)
+
+Search by hanzi, pinyin or English, and filter by authored level, 2025 exam vocabulary estimate, topic, sentence type and grammar point. Use it [online](https://no7z.github.io/hsk-sentences-audio/) or open `dist/index.html` offline.
+
+The [developer setup page](https://no7z.github.io/hsk-sentences-audio/setup.html) (offline: `dist/setup.html`) exports SQL (SQLite/PostgreSQL/MySQL), CSV and Anki files, has Swift / TypeScript / Kotlin models to copy, and writes an LLM prompt with the full schema for an iOS SRS app, a FastAPI backend or a React practice page.
+
+## What's inside
 
 | Level | Sentences | Wordlist coverage | Out-of-level words |
 |---|---|---|---|
@@ -23,26 +55,21 @@ A ready-made data layer for Chinese-learning apps. Every sentence is a self-cont
 | HSK 7–9 (one combined band) | 5577 | 100% (5620/5620 spellings) | n/a* |
 | **Total** | **9931** | — | — |
 
-Release v1.2.1 covers **all three stages of GF0025-2021**: levels 1–6 (elementary and intermediate) and the combined 7–9 advanced band. Companion audio: **19,862 MP3s** (normal + slow speed per sentence, ~610 MB).
+\* 7–9 is the top band, so there are no higher-level words to exclude. It is stored as `hsk_level: 7`, one combined band rather than a seventh level.
 
-\* 7–9 is the top band, so there are no higher-level words to exclude; words outside every official list are reported for review instead (see below).
-
-Release v1.2.0 adds **5,577 sentences for the original
-2021 advanced 7–9 band**, stored as `hsk_level: 7` (one combined band, not a
-separate seventh level). Every one of the 5,620 listed advanced spellings appears
-in at least one sentence, and 144 of the 148 advanced grammar points have at
-least two candidate examples ([grammar coverage audit](docs/advanced-grammar-coverage.md);
-the remaining four are sentence-group points that single sentences cannot show).
-The dataset has 9,931 records and 19,862 audio files. Since v1.2.1 the npm, PyPI and
-Hugging Face packages carry all 9,931 records. Known limits: the advanced audio has been ASR-screened rather than fully listened to, and words
-outside the official lists still need lexical review. See [advanced progress and reproduction
-instructions](docs/ADVANCED-2021.md). The 2025 exam vocabulary estimate is computed for every level the same way: 422 legacy sentences and 4,513 of the new advanced sentences fall in its combined 7–9 band.
+There are 19,862 MP3s, one normal and one slow per sentence.
 
 Grading follows the official *Chinese Proficiency Grading Standards for International Chinese Language Education* (GF0025-2021, a.k.a. "HSK 3.0"): sentences at levels 1–6 **use only vocabulary from that level and below** (zero out-of-level words) while systematically covering that level's wordlist — both properties are machine-checkable with the validator in this repo, not just a claim. The advanced 7–9 band is the top of the standard, so there is no higher level to exclude; instead, words it uses that appear in no official list are reported in `docs/advanced-progress.json` for review, and no zero-OOV claim is made for it.
 
+### Known limits
+
+- **Glosses at levels 1–6** take the first dictionary entry for a word, so some do not fit the sentence (for example 坐 as a surname) and some are empty. The 7–9 band matches glosses to the reading, but not always to the sense.
+- **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. At levels 1–6 the two speeds were synthesized separately, so the slow take is not always much slower, and in 357 sentences it is shorter than the normal one.
+- **Advanced vocabulary**: words that appear in no official list still need review, and four grammar points (sentence groups) cannot be shown by single sentences. See the [grammar coverage audit](docs/advanced-grammar-coverage.md) and [advanced progress](docs/ADVANCED-2021.md).
+
 ## What a record looks like
 
-One record from `dist/sentences.json`:
+One record from `dist/sentences.json`, abridged:
 
 ```json
 {
@@ -71,57 +98,19 @@ Field notes:
 
 - **pinyin / tokens.pinyin** — neutral tones handled (认识 = rèn **shi**), context-sensitive polyphones (要 = yào), erhua (哪儿 = nǎr); sentence-level pinyin is guaranteed consistent with per-token pinyin
 - **exam_vocab_level_2025** — optional vocabulary estimate using the 2025 HSK examination syllabus: the highest token level, with recognition-character fallback for unlisted words. Values 1–6, `7` for the **combined 7–9 band**, or `null` if the tables are unavailable, no Han text can be graded, or any fallback Han character is unlisted. This is **not an official sentence/exam grade**: grammar, context and word senses are not assessed; homographs use their lowest listed word level. The original `hsk_level` remains the GF0025-2021 authored level. Build with `pip install -r requirements-exam.txt` (reviewed third-party [hsk30](https://pypi.org/project/hsk30/), pinned to 0.3.0); its absence does not prevent the text pipeline from running.
-- **topic** — 18 themes (greetings / family / time / food / transport / health…)
+- **topic** — 23 categories (greetings / family / time / food / transport / health…)
 - **sentence_type** — statement / question / imperative
 - **grammar_tags** — official grammar-point IDs (e.g. `"1-09"` = 【一09】 degree adverbs); the full registry with official categories, levels and example sentences lives in `data/grammar_points.json`
 - **audio** — normal + slow MP3s, synthesized locally (CosyVoice2, Apache-2.0) with onset-denoise post-processing; freely redistributable with the dataset
-- Advanced (7–9) slow audio uses native-speed PCM followed by `atempo=0.8`, selected through a matched listening comparison. Legacy level 1–6 audio is retained. See [slow-audio investigation](docs/SLOW-AUDIO-20261117.md).
+- Advanced (7–9) slow audio uses native-speed PCM followed by `atempo=0.8`, selected through a matched listening comparison. Level 1–6 audio predates that method. See [slow-audio investigation](docs/SLOW-AUDIO-20261117.md).
 
-## Use it directly
+## More ways to get the data
 
-- **Browse**: use the [live browser](https://no7z.github.io/hsk-sentences-audio/) or double-click `dist/index.html` for the same experience offline. Search plus five cross-linked facets (authored level / 2025 exam vocabulary estimate / topic / sentence type / grammar point, counts update live), click to play audio
-- **Integrate**: open the [developer setup](https://no7z.github.io/hsk-sentences-audio/setup.html) page or `dist/setup.html` offline — one-click export to SQL (SQLite/PostgreSQL/MySQL), CSV, and Anki import files; copy-paste Swift / TypeScript / Kotlin data models; an "Ask your LLM" prompt generator (iOS SRS app / FastAPI backend / React practice page) with the full schema baked in
-- **Consume programmatically**: read `dist/sentences.json` + `dist/audio/` directly
-
-## Distribution packages
-
-This repository now includes registry-ready, dependency-free loaders. The npm
-tarball and Python wheel contain the 6.1 MB JSON dataset; the 169 MB audio set
-is resolved lazily from configurable URLs.
-
-```bash
-# JavaScript / TypeScript
-npm install hsk-sentences-audio
-
-# Python
-pip install hsk-sentences-audio
-```
-
-```js
-import { loadSentences, filterSentences, audioUrl } from "hsk-sentences-audio";
-const all = await loadSentences();
-const cards = filterSentences(all, { level: 2, topic: "food", limit: 20 });
-console.log(cards[0].chinese, audioUrl(cards[0], { speed: "slow" }));
-```
-
-```python
-from hsk_sentences_audio import audio_url, iter_sentences
-card = next(iter_sentences(level=2, topic="food"))
-print(card["chinese"], audio_url(card, speed="slow"))
-```
-
-- npm: [hsk-sentences-audio](https://www.npmjs.com/package/hsk-sentences-audio)
-  (source: [`packages/npm`](packages/npm))
-- PyPI: [hsk-sentences-audio](https://pypi.org/project/hsk-sentences-audio/)
-  (source: [`packages/python`](packages/python))
-- Hugging Face: [no7z/hsk-sentences-audio](https://huggingface.co/datasets/no7z/hsk-sentences-audio)
+- [`dist/sentences.json`](dist/sentences.json) and [`dist/audio/`](dist/audio) in this repository
+- Loader sources: [`packages/npm`](packages/npm), [`packages/python`](packages/python)
 - Minimal React integration: [`examples/react`](examples/react)
-- Hugging Face dataset card + exporter: [`huggingface`](huggingface) and
-  `python scripts/export_huggingface.py` (default includes all audio; use
-  `--audio-mode none` for a text-only staging export)
-
-See [`RELEASING.md`](RELEASING.md) for the verified release commands and
-registry credential steps.
+- Hugging Face dataset card and exporter: [`huggingface`](huggingface) and `python scripts/export_huggingface.py`
+- Release commands for maintainers: [`RELEASING.md`](RELEASING.md)
 
 ## Build from source
 
@@ -165,12 +154,6 @@ Edit `data/sentences/hsk<level>.yaml`; each sentence needs only three fields:
 
 Pinyin, traditional characters, segmentation, glosses, topic, sentence type, grammar tags and audio are all generated by the pipeline; run the validator once to confirm zero out-of-level words.
 
-## License
-
-- **Code**: MIT (see `LICENSE`)
-- **Dataset (`dist/`)**: CC-BY-SA 4.0 (glosses and per-word pinyin contain CC-CEDICT-derived content; audio synthesized with Apache-2.0 CosyVoice2)
-- Full sources and attribution in [ATTRIBUTION.md](ATTRIBUTION.md)
-
 ## Independent exam vocabulary estimates
 
 The existing `hsk_level` keeps its GF0025-2021 meaning. The additive
@@ -207,3 +190,9 @@ not official English terminology. Tooltips retain the Chinese source and ID.
 Grammar search accepts English, Chinese and IDs in either interface language.
 When adding a new tagged grammar point, add its English label and explanation;
 the web build rejects missing translations for points actually used in data.
+
+## License
+
+- **Code**: MIT (see `LICENSE`)
+- **Dataset (`dist/`)**: CC-BY-SA 4.0 (glosses and per-word pinyin contain CC-CEDICT-derived content; audio synthesized with Apache-2.0 CosyVoice2)
+- Full sources and attribution in [ATTRIBUTION.md](ATTRIBUTION.md)
