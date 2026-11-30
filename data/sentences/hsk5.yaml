@@ -475,7 +475,7 @@ sentences:
   - { chinese: "事情如此简单。", en: "It's that simple.", grammar: [], topic: "feelings" }
   - { chinese: "水灾造成很大损失。", en: "The flood caused heavy losses.", grammar: [], topic: "nature" }
   - { chinese: "这条路宽度不够。", en: "This road isn't wide enough.", grammar: [], topic: "transport" }
-  - { chinese: "这块布只有一寸。", en: "This piece of cloth is only one inch long.", grammar: [], topic: "objects_misc" }
+  - { chinese: "这块布只有一寸。", en: "This piece of cloth measures only one cun (about 3.3 cm).", grammar: [], topic: "objects_misc" }
   - { chinese: "答案要和问题对应。", en: "Answers must match questions.", grammar: [], topic: "school_work" }
   - { chinese: "两种观点对立。", en: "The two views oppose.", grammar: [], topic: "feelings" }
   - { chinese: "他在寻求帮助。", en: "He is seeking help.", grammar: [], topic: "feelings" }

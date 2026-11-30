@@ -6,7 +6,7 @@
   "legacy_records_sha256": "10537cecf928bc3b96bc3310d56d5fd2db9ece95ad849e0e101e776856566717"
  },
  "records": 4354,
- "legacy_records_sha256": "2d64766c2a0c84a6dffbe5e7cfd1dc6f1860586f57223330e4d300cac3a5c067",
+ "legacy_records_sha256": "28f99949260220a5fa46893fb4777caf79fe18e11d27a5831c147a65a717681b",
  "audio_files": 8708,
  "audio_tree_sha256": "75ca4d7bab889bbf3a60db00788ecf53bfce3079b75744f41cc0060731cb7984",
  "audio_hash_method": "SHA256 of UTF-8 sorted relative POSIX path + NUL + file SHA256 + LF for each audio file",
@@ -12353,7 +12353,7 @@
      "placeholder -> The flood caused heavy losses."
     ],
     "hsk5-0451": [
-     "placeholder -> This piece of cloth is only one inch long."
+     "placeholder -> This piece of cloth measures only one cun (about 3.3 cm)."
     ],
     "hsk5-0480": [
      "placeholder -> This problem is very widespread."
@@ -12449,7 +12449,7 @@
      "placeholder -> Forests can regenerate."
     ],
     "hsk6-0347": [
-     "placeholder -> He puts a lot of pressure on everyone."
+     "placeholder -> He makes everyone feel oppressed."
     ],
     "hsk6-0348": [
      "placeholder -> The toilet is next to the corridor."
@@ -12491,7 +12491,7 @@
      "placeholder -> The police caught the robber."
     ],
     "hsk6-0790": [
-     "placeholder -> The academic community fully recognizes it."
+     "placeholder -> It is well regarded throughout the academic community."
     ],
     "hsk6-0806": [
      "placeholder -> Everyone sees him as a role model."

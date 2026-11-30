@@ -365,7 +365,7 @@ sentences:
   - { chinese: "他打单打，我打双打。", en: "He plays singles; I play doubles.", grammar: [], topic: "sports_leisure", gloss: { 打: "to play (a ball game)" } }
   - { chinese: "军队占据了那座山。", en: "The army took the mountain.", grammar: [], topic: "objects_misc" }
   - { chinese: "他把名字印在书上。", en: "He printed his name on the book.", grammar: ["把字句"], topic: "objects_misc" }
-  - { chinese: "他给大家很大压迫。", en: "He puts a lot of pressure on everyone.", grammar: [], topic: "feelings", gloss: { 给: "to give" } }
+  - { chinese: "他给大家很大压迫。", en: "He makes everyone feel oppressed.", grammar: [], topic: "feelings", gloss: { 给: "to give" } }
   - { chinese: "厕所在楼道旁边。", en: "The toilet is next to the corridor.", grammar: [], topic: "location" }
   - { chinese: "原来是你！", en: "So it was you!", grammar: [], topic: "feelings", gloss: { 原来: "as it turns out; so" } }
   - { chinese: "请原谅我。", en: "Please forgive me.", grammar: [], topic: "feelings" }
@@ -812,7 +812,7 @@ sentences:
   - { chinese: "商店卖电器。", en: "The shop sells appliances.", grammar: [], topic: "shopping" }
   - { chinese: "他坐电车去。", en: "He takes the tram.", grammar: [], topic: "transport", gloss: { 坐: "to travel by; to take (a vehicle)" } }
   - { chinese: "这条路很畅通。", en: "This road is clear.", grammar: [], topic: "transport" }
-  - { chinese: "学术界都很认可。", en: "The academic community fully recognizes it.", grammar: [], topic: "school_work" }
+  - { chinese: "学术界都很认可。", en: "It is well regarded throughout the academic community.", grammar: [], topic: "school_work" }
   - { chinese: "他去了好几番。", en: "He went several times.", grammar: [], topic: "transport", gloss: { 几: "a few; several" } }
   - { chinese: "他腿疼痛。", en: "His leg is in pain.", grammar: [], topic: "health_body" }
   - { chinese: "他得了一种疾病。", en: "He has a disease.", grammar: [], topic: "health_body", gloss: { 得: "to catch (an illness)" } }
