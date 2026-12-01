@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 from scripts.hsk_validate import hsk_segment, load_levels
 
 
-LEGACY_BASELINE = "data/baselines/v1.2.1.json"
+LEGACY_BASELINE = "data/baselines/v1.2.2.json"
 
 
 def digest(path):

@@ -11,7 +11,7 @@
 | 词表字形覆盖 | **5,620/5,620**（`advanced-progress.json` 的 `missing_spellings` 为空）；其中 5,564 种是刻意标注的目标词 |
 | 语法点覆盖 | **144/148**，每点至少 2 句候选例句；145–148 为句群，单句数据按设计不适用。见 [advanced-grammar-coverage.md](advanced-grammar-coverage.md) |
 | 音频 | 每批 Whisper small 筛查，超阈值的句子换随机种子重生成；重试后仍标记的句子由维护者逐句试听确认 |
-| 版本基线 | 旧 4,354 条记录只在 29 条的拼音字段上有改动（见下文），8,708 个 MP3 和参考音色逐字节不变；`audit_advanced.py` 按 `data/baselines/v1.2.0.json` 核对 |
+| 版本基线 | 旧 4,354 条记录只在 29 条的拼音字段上有改动（见下文），8,708 个 MP3 和参考音色逐字节不变；以上为 v1.2.0 时的状态，之后的改动见 `data/baselines/v1.2.1.json` 与 `v1.2.2.json`，`audit_advanced.py` 按最新的 `v1.2.2.json` 核对 |
 
 尚未完成、因此**不是发布版**：
 
@@ -33,10 +33,10 @@
   截至本文更新，均未推送、合并或发布。
 - 原有 4,354 条记录的原等级、ID、中文、译文、分词、词义及考试词汇估算保持不变；
   2026-11-21 经维护者同意，只修正了 29 条记录的拼音字段（见“拼音”一节）。
-- 原有 8,708 个 MP3 和 `data/reference/` 两个参考文件保持逐字节不变。
+- `data/reference/` 两个参考文件保持逐字节不变；原有 8,708 个 MP3 到 v1.2.1 为止不变，v1.2.2 重做了全部慢速和 63 句常速（见 `data/baselines/v1.2.2.json`）。
 - 已发布版本的指纹保存在 `data/baselines/v1.1.0.json`（不再改动）。拼音修正后的旧数据指纹在
   `data/baselines/v1.2.0.json`（随 GitHub v1.2.0 发布），其中逐条列出相对 v1.1.0 改了哪些记录、哪些读音；
-  审计脚本以它为准（常量 `LEGACY_BASELINE`）。v1.1.0 的完整逐文件哈希和旧 JSON
+  v1.2.1、v1.2.2 的改动依次记在同目录的 `v1.2.1.json`、`v1.2.2.json`，审计脚本以最新一份为准（常量 `LEGACY_BASELINE`）。v1.1.0 的完整逐文件哈希和旧 JSON
   另存本机 `.local/advanced-baseline/`；用 `--baseline` 对照它时，这 29 条会列为改动。`audit_advanced.py` 每次均核对版本基线，
   加上 `--baseline .local/advanced-baseline` 可给出本机逐项差异。
 - `build.py --level 7` 只重建高等档；已存在高等 ID 的中文、译文或数量若被改动，构建会拒绝。

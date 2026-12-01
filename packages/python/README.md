@@ -11,7 +11,7 @@ card = next(iter_sentences(level=2, topic="food"))
 print(card["chinese"], audio_url(card, speed="slow"))
 ```
 
-The wheel contains the 20 MB JSON dataset, not the ~610 MB audio collection.
+The wheel contains the 21 MB JSON dataset, not the ~610 MB audio collection.
 Audio URLs default to the repository's hosted `dist/` assets; pass `base_url`
 to use your own CDN.
 

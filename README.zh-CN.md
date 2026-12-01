@@ -32,7 +32,7 @@ card = next(iter_sentences(level=2, topic="food"))
 print(card["chinese"], audio_url(card, speed="slow"))
 ```
 
-两个加载器都没有依赖，自带 20 MB 的 JSON；音频（约 610 MB）用到时才按 URL 获取，默认来自 GitHub，也可以换成你自己的地址。
+两个加载器都没有依赖，自带 21 MB 的 JSON；音频（约 610 MB）用到时才按 URL 获取，默认来自 GitHub，也可以换成你自己的地址。
 
 ## 在线浏览
 

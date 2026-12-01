@@ -8,7 +8,7 @@ import json
 from typing import Any, Iterator, Literal, Optional
 from urllib.parse import urljoin
 
-__version__ = "1.2.1"
+__version__ = "1.2.2"
 DATASET_LICENSE = "CC-BY-SA-4.0"
 DEFAULT_AUDIO_BASE_URL = "https://raw.githubusercontent.com/no7z/hsk-sentences-audio/main/dist/"
 
