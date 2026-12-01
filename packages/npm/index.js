@@ -1,4 +1,4 @@
-export const DATASET_VERSION = "1.2.1";
+export const DATASET_VERSION = "1.2.2";
 export const DATASET_LICENSE = "CC-BY-SA-4.0";
 export const DEFAULT_AUDIO_BASE_URL =
   "https://raw.githubusercontent.com/no7z/hsk-sentences-audio/main/dist/";

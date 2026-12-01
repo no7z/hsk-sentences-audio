@@ -28,7 +28,7 @@ tags:
 combined 7–9 advanced band (stored as `hsk_level: 7`, one band rather than a
 seventh level), with pinyin, English translations, per-word glosses, grammar
 tags, and normal/slow synthetic speech. The complete export contains 19,862 MP3
-files (version 1.2.1).
+files (version 1.2.2).
 
 ## Dataset structure
 

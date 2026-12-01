@@ -122,7 +122,7 @@ def main() -> None:
     shutil.copy2(ROOT / "ATTRIBUTION.md", out / "ATTRIBUTION.md")
     shutil.copy2(ROOT / "dist" / "exam_vocab_metadata.json", out / "exam_vocab_metadata.json")
     metadata = {
-        "version": "1.2.1",
+        "version": "1.2.2",
         "records": len(records),
         "audio_files": len(audio_files),
         "audio_directories": dict(sorted(per_dir.items())),

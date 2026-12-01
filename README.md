@@ -32,7 +32,7 @@ card = next(iter_sentences(level=2, topic="food"))
 print(card["chinese"], audio_url(card, speed="slow"))
 ```
 
-The loaders have no dependencies. They bundle the 20 MB JSON; audio (about 610 MB) is fetched by URL when you need it, from GitHub by default or from your own host.
+The loaders have no dependencies. They bundle the 21 MB JSON; audio (about 610 MB) is fetched by URL when you need it, from GitHub by default or from your own host.
 
 ## Browse it
 
