@@ -8,7 +8,7 @@
  "records": 4354,
  "legacy_records_sha256": "28f99949260220a5fa46893fb4777caf79fe18e11d27a5831c147a65a717681b",
  "audio_files": 8708,
- "audio_tree_sha256": "75ca4d7bab889bbf3a60db00788ecf53bfce3079b75744f41cc0060731cb7984",
+ "audio_tree_sha256": "206e42dca8892dfca4f75de33cd2bed2c07ee55269c5d1dd5bee36fe66c10797",
  "audio_hash_method": "SHA256 of UTF-8 sorted relative POSIX path + NUL + file SHA256 + LF for each audio file",
  "reference": {
   "data/reference/ref_female.txt": "43eeb6542a3d6b6b027c7355ef3caff06702e65ba4f555563a27696b8dd5b2c8",
@@ -12525,6 +12525,320 @@
    "records": {
     "hsk3-0550": [
      "The exam is近; prepare well. -> The exam is approaching; prepare well."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "fields": [
+    "audio files (normal + slow)"
+   ],
+   "reason": "Speech recognition (Paraformer and SenseVoice) flagged 66 legacy normal takes where both models erred on the same syllable. The maintainer listened to all 66 and chose which to replace: 61 sentences re-synthesized with CosyVoice2 at speed 1.0 and a fixed seed, slow = same PCM + ffmpeg atempo=0.8. Text, pinyin, tokens, glosses and audio_meta unchanged.",
+   "records": {
+    "hsk1-0035": [
+     "seed 60",
+     "normal 304173e3b92f -> 5dfc40181253",
+     "slow ee078f66a57d -> 1b3ac2639ced"
+    ],
+    "hsk1-0080": [
+     "seed 82",
+     "normal a80ab4235816 -> ad7727ea465f",
+     "slow 5bbcbb83863f -> 7fe115dc94d3"
+    ],
+    "hsk1-0089": [
+     "seed 71",
+     "normal 83f98405f698 -> 6800775a9c77",
+     "slow 37b609a3bddc -> ef0946c40c7f"
+    ],
+    "hsk1-0091": [
+     "seed 69",
+     "normal 11531c94f840 -> 75c4b5e2ec35",
+     "slow daad78296ca9 -> 1e891442981a"
+    ],
+    "hsk2-0144": [
+     "seed 60",
+     "normal cfb5047703f9 -> 6d01b423b8e0",
+     "slow e3c41ca891f3 -> 67608213cc5c"
+    ],
+    "hsk2-0215": [
+     "seed 60",
+     "normal 082b0b035016 -> d1b0a140e441",
+     "slow ebf4dda799c6 -> a3c805be2cc2"
+    ],
+    "hsk2-0316": [
+     "seed 60",
+     "normal a7cb89794b75 -> 628c826f8a1a",
+     "slow 12cd22100bc1 -> 76334856bbc4"
+    ],
+    "hsk2-0323": [
+     "seed 60",
+     "normal e32611f7caf7 -> 7fac2bc8cafd",
+     "slow 82425bac249e -> 03c30c58437f"
+    ],
+    "hsk3-0116": [
+     "seed 60",
+     "normal 7137468925cc -> 38e76192271e",
+     "slow d7ec0191d98e -> 67f3f2943c8c"
+    ],
+    "hsk3-0135": [
+     "seed 61",
+     "normal f025c65237fb -> 84d2377a3378",
+     "slow 48e01815471f -> cb5379157cbe"
+    ],
+    "hsk3-0471": [
+     "seed 61",
+     "normal 6ef21e251578 -> fdc925899f42",
+     "slow 31a46819ad8b -> 3317ffdf7dbc"
+    ],
+    "hsk3-0528": [
+     "seed 60",
+     "normal b14ef57e5b1c -> 54d5a0a88d23",
+     "slow 3b23d8f79dc4 -> a8ff6c38b6ab"
+    ],
+    "hsk3-0621": [
+     "seed 60",
+     "normal 7f0e3bfff603 -> 1a020fdb18b8",
+     "slow 871a1500e466 -> 4860e131171a"
+    ],
+    "hsk3-0716": [
+     "seed 60",
+     "normal f7a61eb63d24 -> b45f4eb8e4c3",
+     "slow 6d75a221f347 -> 675fafac9c6e"
+    ],
+    "hsk4-0017": [
+     "seed 60",
+     "normal 0ae10e618d75 -> dd5406cf088d",
+     "slow 1f64767f1c0a -> 51250d843b99"
+    ],
+    "hsk4-0060": [
+     "seed 80",
+     "normal 33443666198f -> 51d4466b131b",
+     "slow 9d7808cb8687 -> 7017db1ea027"
+    ],
+    "hsk4-0142": [
+     "seed 60",
+     "normal 2a815cc7a776 -> 6e0be087175b",
+     "slow 2beb7850cfdb -> 2bc6bfbb5292"
+    ],
+    "hsk4-0195": [
+     "seed 61",
+     "normal 092c2ff94003 -> 7e2b53231bf7",
+     "slow 4c1eb06acda5 -> e0fd8c4532a6"
+    ],
+    "hsk4-0523": [
+     "seed 61",
+     "normal 63ccb4b5ffc3 -> 636089f24e56",
+     "slow e2096b9567e4 -> 3a4997338cde"
+    ],
+    "hsk4-0620": [
+     "seed 78",
+     "normal ace81c72bacd -> c133b9d78b99",
+     "slow d63925dc2151 -> 6fe1de616006"
+    ],
+    "hsk4-0711": [
+     "seed 60",
+     "normal e40ee814cce7 -> af7073c52712",
+     "slow d232b8e93ddb -> 77e7f48fb628"
+    ],
+    "hsk4-0733": [
+     "seed 60",
+     "normal 502e86dfb05a -> 2a543d8779c2",
+     "slow ac9b93b1e2d3 -> b57f0141480a"
+    ],
+    "hsk4-0755": [
+     "seed 60",
+     "normal 5e781e01757c -> c62d78198991",
+     "slow 4ec204f1dbe2 -> 8e87fc5ce256"
+    ],
+    "hsk4-0801": [
+     "seed 60",
+     "normal 6b32d0e608a0 -> 6988e22bc390",
+     "slow 8cd4f21881b4 -> 0b610fd51a86"
+    ],
+    "hsk5-0022": [
+     "seed 60",
+     "normal f4c0a7df292d -> 48f765928d89",
+     "slow 387193175df2 -> b0f678218206"
+    ],
+    "hsk5-0062": [
+     "seed 61",
+     "normal ddfad9252e39 -> 74d4cc56b4f8",
+     "slow abfaf570b419 -> 5c2a3de4cb35"
+    ],
+    "hsk5-0146": [
+     "seed 60",
+     "normal 2d11d18d73ab -> 078b3b5db298",
+     "slow b536cbae164a -> e78da649b685"
+    ],
+    "hsk5-0150": [
+     "seed 60",
+     "normal acfec527f91f -> 2552def2177d",
+     "slow 8164de0d7a2f -> 86c20e891b74"
+    ],
+    "hsk5-0236": [
+     "seed 78",
+     "normal c35f663be379 -> 7fb893736503",
+     "slow 98a39fad765c -> fc12831d82ea"
+    ],
+    "hsk5-0306": [
+     "seed 60",
+     "normal a93dcab264fe -> f0aad910408a",
+     "slow 6a94b551d303 -> 7fc9971f4aa7"
+    ],
+    "hsk5-0382": [
+     "seed 66",
+     "normal 358afdc382ff -> 5cbaf9116278",
+     "slow b6efa7d9b47a -> 6eeafea34e9f"
+    ],
+    "hsk5-0427": [
+     "seed 68",
+     "normal c48d803767aa -> 2751f4a24732",
+     "slow b0de7bf090ec -> 840b81a63cc1"
+    ],
+    "hsk5-0502": [
+     "seed 60",
+     "normal 247bd6ec9e4a -> 4b7e9307de5e",
+     "slow cfbe12989db5 -> 81a11c597032"
+    ],
+    "hsk5-0564": [
+     "seed 60",
+     "normal e26dbc53c0ad -> ac8397670790",
+     "slow f7f212601814 -> da1df0f5f1c0"
+    ],
+    "hsk5-0587": [
+     "seed 60",
+     "normal afaa93e8bab9 -> 21bde8e13b6f",
+     "slow a5889517b576 -> 3fc9f8767d2c"
+    ],
+    "hsk5-0631": [
+     "seed 60",
+     "normal 3e7b737324ee -> 3b3ad9161ae4",
+     "slow 549dfc808a6d -> f079eb2a25ae"
+    ],
+    "hsk5-0761": [
+     "seed 81",
+     "normal 77ae6afe1451 -> fb5cceb91c9e",
+     "slow 6d445f90877c -> e87721b18700"
+    ],
+    "hsk5-0943": [
+     "seed 61",
+     "normal 9bbc5a2eb0d8 -> bc13428e691d",
+     "slow 3ae9a037c644 -> e6ed668b9b81"
+    ],
+    "hsk5-0956": [
+     "seed 60",
+     "normal 040c80476639 -> f6ded2a637ac",
+     "slow 80649f827a8f -> f1ee7086c861"
+    ],
+    "hsk6-0009": [
+     "seed 60",
+     "normal 83c699ff42e9 -> d7f93496e73e",
+     "slow 57bd644356b5 -> 3a7f31ffc1f2"
+    ],
+    "hsk6-0076": [
+     "seed 60",
+     "normal a65304204a6f -> 66ba462c86f1",
+     "slow f66026d02f54 -> 25c9da92388c"
+    ],
+    "hsk6-0138": [
+     "seed 60",
+     "normal 455e0d2aa112 -> 86eb77f592d8",
+     "slow b4620b3b0f34 -> 5148db42946a"
+    ],
+    "hsk6-0160": [
+     "seed 60",
+     "normal e67158ea5f8e -> 4bdfe2450e75",
+     "slow 90f632c87f92 -> 729c30d688b4"
+    ],
+    "hsk6-0167": [
+     "seed 60",
+     "normal 864f3796ae29 -> fbcd557e1d41",
+     "slow 4fe10467101b -> 1ad16773921e"
+    ],
+    "hsk6-0254": [
+     "seed 75",
+     "normal cd444209674c -> 465d902ac732",
+     "slow 11cff9a666e3 -> c67a36e4070d"
+    ],
+    "hsk6-0271": [
+     "seed 60",
+     "normal 10acd59856d1 -> be64f9eebf1e",
+     "slow c26ba09d2fe8 -> 2369c8639f2d"
+    ],
+    "hsk6-0307": [
+     "seed 75",
+     "normal 16883709319e -> 4a174d691fe0",
+     "slow 371d285ce800 -> b6af96ecbcc3"
+    ],
+    "hsk6-0351": [
+     "seed 83",
+     "normal e4543ff16821 -> 314446fe08b5",
+     "slow 0d07f15a12bc -> 263cba7472eb"
+    ],
+    "hsk6-0388": [
+     "seed 67",
+     "normal f34bb1720a06 -> 4629de5b4625",
+     "slow 0cf9510a91b7 -> c4ccd29eb15b"
+    ],
+    "hsk6-0421": [
+     "seed 60",
+     "normal 9de49abc7141 -> d524a4a83e75",
+     "slow 88f50efb3788 -> b5f35218e950"
+    ],
+    "hsk6-0481": [
+     "seed 60",
+     "normal 6b525b2d904b -> 99581eed11c2",
+     "slow 52920a39e66e -> cbbbeee7c399"
+    ],
+    "hsk6-0486": [
+     "seed 60",
+     "normal a8685a9c66cd -> eb02b4e66b1e",
+     "slow cfa5743ccbce -> ff6023952351"
+    ],
+    "hsk6-0642": [
+     "seed 60",
+     "normal 72511925c777 -> bdeb836b8448",
+     "slow 7d8b33c0b70d -> d635b0235f8a"
+    ],
+    "hsk6-0664": [
+     "seed 60",
+     "normal dfe01f5bf111 -> 809516d31f6d",
+     "slow 60df094d5b84 -> 125e5e2ec017"
+    ],
+    "hsk6-0669": [
+     "seed 70",
+     "normal fcce586f445e -> bb8a7d32c6d1",
+     "slow ff68bb666877 -> f4d96b376a0d"
+    ],
+    "hsk6-0675": [
+     "seed 65",
+     "normal 2ff5d493c797 -> 4d2201ef7ed8",
+     "slow 95e846fd3cee -> 6ca72b28df8d"
+    ],
+    "hsk6-0681": [
+     "seed 60",
+     "normal e548148b39ca -> 83cf6570d43c",
+     "slow 8ebf30d93bc3 -> 3ac03be91bba"
+    ],
+    "hsk6-0719": [
+     "seed 60",
+     "normal c39f71389ea6 -> 76ab55577a51",
+     "slow 7d587f7de161 -> d0a18194e993"
+    ],
+    "hsk6-0830": [
+     "seed 60",
+     "normal 9b061dbd9512 -> 268713d1595d",
+     "slow dfeab781f5ef -> 27040d440ccc"
+    ],
+    "hsk6-0851": [
+     "seed 60",
+     "normal 9c7c2d5f5a19 -> 5355978e1b46",
+     "slow 6e043d5730e9 -> 55865c91d47d"
+    ],
+    "hsk6-1033": [
+     "seed 62",
+     "normal 3b94c71cbdc0 -> 80b6ad5c9ee3",
+     "slow 6f50a065f555 -> 3b29a33905bf"
     ]
    }
   }

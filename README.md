@@ -64,7 +64,7 @@ Grading follows the official *Chinese Proficiency Grading Standards for Internat
 ### Known limits
 
 - **Glosses** are mostly dictionary glosses, not translations in context. At levels 1–6 they were read through word by word and the ambiguous words checked in their sentences; a gloss may still list more senses than the sentence uses. The 7–9 band matches glosses to the reading, but not always to the sense.
-- **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. The slow take is the normal take at 0.8× speed (about 24% longer), so it inherits that take's pronunciation and pace. At levels 1–6 the original PCM was not kept, so the slow MP3 is made from the normal MP3. See the [slow-audio notes](docs/SLOW-AUDIO-20261117.md).
+- **Audio** is synthetic. The advanced audio was screened with speech recognition and flagged sentences were re-synthesized; it has not been listened to sentence by sentence. The slow take is the normal take at 0.8× speed (about 24% longer), so it inherits that take's pronunciation and pace. At levels 1–6 the original PCM was mostly not kept, so most slow MP3s are made from the normal MP3. See the [slow-audio notes](docs/SLOW-AUDIO-20261117.md).
 - **Advanced vocabulary**: words that appear in no official list still need review, and four grammar points (sentence groups) cannot be shown by single sentences. See the [grammar coverage audit](docs/advanced-grammar-coverage.md) and [advanced progress](docs/ADVANCED-2021.md).
 
 ## What a record looks like
